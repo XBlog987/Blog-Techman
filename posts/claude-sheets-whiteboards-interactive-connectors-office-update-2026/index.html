@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="default">
+
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude 新增协作表格和白板，团队可以直接和 AI 改同一份文件 · 科技狂人</title>
+<meta name="description" content="解读 Claude 协作表格、白板、Data 和交互式连接器更新，核对 Meetings 开放口径、付费套餐、企业默认设置及团队读写权限。">
+<meta name="keywords" content="Claude 办公,Claude Sheets,Claude Whiteboards,Claude Data,Claude Meetings,交互式连接器">
+<meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://techman.blog/posts/claude-sheets-whiteboards-interactive-connectors-office-update-2026/">
+<meta property="og:title" content="Claude 新增协作表格和白板，团队可以直接和 AI 改同一份文件">
+<meta property="og:description" content="解读 Claude 协作表格、白板、Data 和交互式连接器更新，核对 Meetings 开放口径、付费套餐、企业默认设置及团队读写权限。">
+<meta property="og:url" content="https://techman.blog/posts/claude-sheets-whiteboards-interactive-connectors-office-update-2026/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="科技狂人">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://techman.blog/assets/media/a52482fe-a306-4665-a153-332b4be163cd.png"><meta property="og:image:alt" content="科技狂人">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Claude 新增协作表格和白板，团队可以直接和 AI 改同一份文件">
+<meta name="twitter:description" content="解读 Claude 协作表格、白板、Data 和交互式连接器更新，核对 Meetings 开放口径、付费套餐、企业默认设置及团队读写权限。">
+<meta name="twitter:image" content="https://techman.blog/assets/media/a52482fe-a306-4665-a153-332b4be163cd.png">
+<meta name="author" content="狂人哥"><meta property="article:published_time" content="2026-11-12T08:17:37&#43;08:00"><meta property="article:modified_time" content="2026-11-12T08:17:48&#43;08:00"><meta property="article:tag" content="Claude"><meta property="article:tag" content="AI智能体"><meta property="article:tag" content="Anthropic"><meta property="article:tag" content="AI办公">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://techman.blog/posts/claude-sheets-whiteboards-interactive-connectors-office-update-2026/#article","@type":"BlogPosting","author":{"@type":"Person","name":"狂人哥"},"dateModified":"2026-11-12T08:17:48+08:00","datePublished":"2026-11-12T08:17:37+08:00","description":"解读 Claude 协作表格、白板、Data 和交互式连接器更新，核对 Meetings 开放口径、付费套餐、企业默认设置及团队读写权限。","headline":"Claude 新增协作表格和白板，团队可以直接和 AI 改同一份文件","inLanguage":"zh-CN","mainEntityOfPage":{"@id":"https://techman.blog/posts/claude-sheets-whiteboards-interactive-connectors-office-update-2026/","@type":"WebPage"},"url":"https://techman.blog/posts/claude-sheets-whiteboards-interactive-connectors-office-update-2026/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://techman.blog/","name":"科技狂人","position":1},{"@type":"ListItem","item":"https://techman.blog/posts/claude-sheets-whiteboards-interactive-connectors-office-update-2026/","name":"Claude 新增协作表格和白板，团队可以直接和 AI 改同一份文件","position":2}]}]}</script>
+
+<script>(()=>{let mode='system';try{const saved=localStorage.getItem('reader-theme');if(['system','light','dark'].includes(saved))mode=saved}catch{}const root=document.documentElement;root.dataset.colorMode=mode;root.classList.toggle('dark',mode==='dark'||(mode==='system'&&matchMedia('(prefers-color-scheme: dark)').matches))})();</script>
+<link rel="stylesheet" href="https://techman.blog/assets/theme/style.css">
+<link rel="stylesheet" href="https://techman.blog/assets/theme/advertisements.css">
+<link rel="stylesheet" href="https://techman.blog/assets/theme/search.css"><script defer src="https://techman.blog/assets/theme/search.js"></script>
+
+<link rel="stylesheet" href="https://techman.blog/assets/theme/viewer.css">
+<link rel="stylesheet" href="https://techman.blog/assets/theme/reader.css">
+<link rel="icon" href="https://techman.blog/assets/media/a52482fe-a306-4665-a153-332b4be163cd.png">
+<link rel="stylesheet" href="https://techman.blog/assets/theme/artalk.css"><script defer src="https://techman.blog/assets/theme/artalk.js"></script>
+<script defer src="https://techman.blog/assets/theme/theme.js"></script>
+<script defer src="https://techman.blog/assets/theme/reader.js"></script>
+<script defer src="https://techman.blog/assets/theme/viewer.js"></script>
+<script defer src="https://techman.blog/assets/theme/image-viewer.js"></script>
+
+<script defer src="https://techman.blog/assets/theme/interactions.js"></script>
+
+<meta name="msvalidate.01" content="2E98BBEC61E7FACB09A1D966B3AA1A84" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HWDB9J6RQS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-HWDB9J6RQS');
+</script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "ugvntaboy2");
+</script>
+
+<script defer src="https://techman.blog/assets/xblog/google-analytics.js" data-xblog-google-analytics="G-HWDB9J6RQS" data-site-hosts="techman.blog,www.techman.blog"></script></head>
+
+<body class="reader-page article-page">
+
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site-header">
+<div class="header-inner">
+<a class="brand" href="https://techman.blog/"><img src="https://techman.blog/assets/media/a52482fe-a306-4665-a153-332b4be163cd.png" alt="" width="38" height="38"><span>科技狂人</span></a>
+<nav id="site-navigation" aria-label="站点导航"><a href="https://techman.blog/">首页</a><a href="https://techman.blog/categories/aps/">机场推荐</a><a href="https://techman.blog/categories/news/">最新动态</a><a href="https://techman.blog/categories/docs/">使用教程</a><a href="https://techman.blog/categories/si/">SI&amp;AI资讯</a><a href="https://techman.blog/categories/qs/">常见问题</a></nav>
+<a class="search-toggle" href="https://techman.blog/search/" data-open-dialog="search-dialog" aria-haspopup="dialog" aria-controls="search-dialog" aria-label="搜索" title="搜索"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a>
+<button id="theme-mode" class="theme-toggle theme-cycle" type="button" aria-label="明暗模式：跟随系统，点击切换为明亮" title="跟随系统 · 点击切换为明亮">
+<svg class="theme-icon-system" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>
+<svg class="theme-icon-moon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 15.5A8.5 8.5 0 0 1 8.5 3.8 8.5 8.5 0 1 0 20.2 15.5Z"/></svg>
+<svg class="theme-icon-sun" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+<span id="theme-mode-status" class="visually-hidden" role="status" aria-live="polite"></span>
+<button id="menu-toggle" class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="打开菜单" title="打开菜单">
+<svg class="menu-icon-open" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+<svg class="menu-icon-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
+</button>
+</div>
+</header>
+
+<div class="page-viewport article-viewport"><div class="page-scroll article-scroll">
+<main id="main" tabindex="-1" class="shell article-shell" data-has-toc="true">
+
+<nav class="breadcrumbs" aria-label="面包屑导航"><ol><li><a href="https://techman.blog/">科技狂人</a></li><li><span aria-current="page">Claude 新增协作表格和白板，团队可以直接和 AI 改同一份文件</span></li></ol></nav>
+
+
+
+<article data-pagefind-body>
+<header class="article-header">
+<div class="eyebrow" data-pagefind-ignore>文章</div>
+<h1 data-pagefind-meta="title">Claude 新增协作表格和白板，团队可以直接和 AI 改同一份文件</h1>
+<div class="metadata" data-pagefind-ignore><span>狂人哥</span><time datetime="2026-11-12T08:17:37&#43;08:00">2026-11-12</time><span><span id="page-views">—</span> 次阅读</span></div>
+<div class="chips" data-pagefind-ignore><a href="https://techman.blog/categories/si/">SI&amp;AI资讯</a></div>
+</header>
+<div class="prose"><p>11 月 10 日，Anthropic 一次更新了 Claude 的多项办公功能。Sheets 与 Whiteboards 以 beta 方式推出，前者可以让同事和 AI 一起改表格，后者提供共享白板。原来的 Dashboards 则以 Claude Data 的名称转为正式可用。交互式连接器也开始把支持的业务应用完整放进聊天旁边。这些变化围绕同一件事展开，一份工作从讨论、整理到修改，可以继续留在团队共同操作的文件和应用里。<a href="https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors">Anthropic 更新总览</a></p>
+<h2 id="heading">从一个活动方案看这次更新</h2>
+<p>假设一个小团队要做年末新品活动。讨论时，几个人先把目标、待办和时间写进白板，让 Claude 按主题整理，再补出负责人和日期。预算确定后，把成本和预订量放进表格，团队继续修改数量、公式和备注。等活动开始，再用连接到业务数据的看板观察变化。这是按官方功能设计的假设场景，具体结果仍取决于资料、权限和团队实际操作。</p>
+<p>这条路径里，Whiteboards 负责容纳尚未定型的想法，Sheets 负责把数量关系落到可修改的格子上。官方演示用派的上市计划串起口味、定价、采购、运输和交付，白板里可以看到多人协作光标与 Claude 的位置。它让读者更容易理解这次产品设计的重点，方案可以被人继续拖动、改写和补充。<a href="https://claude.com/resources/articles/sheets-whiteboards-data">白板、表格与 Data 的功能说明</a></p>
+<p><img src="https://techman.blog/assets/media/99f85578-3cd9-46ab-9969-8b891b79b728.png" alt="Claude 白板产品演示，在派的上市时间线上展示团队成员与 AI 的协作位置"></p>
+<p><em>图为 Anthropic 的 Claude 白板产品演示，由 TechRadar 刊载。项目及数字为演示内容，2026 年 11 月 12 日核查。<a href="https://www.techradar.com/pro/claude-can-now-join-your-weekly-meeting-to-take-notes-and-even-start-work-for-you-and-thats-not-all-with-new-spreadsheet-whiteboard-tools-and-more-helping-conquer-the-world-of-frontier-work">配图来源</a></em></p>
+<p>Sheets 支持工作表标签、公式、格式和下拉选项，AI 在格子里做的改动会被说明。现阶段的定位是基础协作表格，文件可导出为 XLSX 或 CSV，也可以继续进入专业表格工具。对活动预算这样的工作，价值在于多人和 AI 围绕同一份数据接着改。已有复杂宏、外部数据依赖或特殊计算要求的团队，还需要按自己的文件验证适配情况。<a href="https://claude.com/resources/articles/sheets-whiteboards-data">Claude Sheets 的当前能力</a></p>
+<h2 id="heading-1">应用打开以后，修改要落在哪里</h2>
+<p>连接器的升级让这条链能延伸到团队原来使用的软件。支持的 Confluence 页面、Notion 文档或 Box 文件可以在 Claude 对话旁边打开，用户自己编辑，也能让 Claude 在原工具中改动并批准相应动作。应用能提供哪些视图、允许 AI 做哪些事，由对应连接器决定。对已经有固定流程的团队，这意味着客户资料和项目文档有机会继续放在原系统里，AI 参与修改时也保留原来的工作对象。<a href="https://claude.com/resources/articles/interactive-connectors-full-tool">交互式连接器更新</a></p>
+<p>这和让 AI 另写一份内容有实际差别。设想销售团队把旧产品价格表复制到聊天里，后续报价改了，复制出去的那份资料就需要重新对齐。若支持的业务应用直接打开，团队可以在原页面核对内容、审阅修改，减少多份副本之间的来回。这里省下的是搬运和核对上下文的工作，最终发给客户的内容仍由团队确认。</p>
+<p>管理员可以集中授权连接器，再按角色和访问范围分配给成员。官方帮助页同时说明，连接服务的权限和身份系统继续参与访问判断。因此，一位员工可以读哪些客户记录、能否修改字段，都要沿着原业务系统和 Claude 的设置来确定。这个层面也延续了本站此前讨论 Claude Duet 时的授权问题，AI 接手更长的任务后，操作范围需要跟着任务一起明确。<a href="https://support.claude.com/en/articles/15537633-auto-connect-your-organization-s-apps-to-claude">组织连接器授权说明</a> · <a href="/posts/claude-duet-proactive-agent-preview-usage-approvals-2026">Claude Duet 研究预览</a></p>
+<p>Claude Data 还把“大家用同一个数字”推进了一步。数据团队可以认证查询口径，让基于同一指标的图表带上标记；共享看板的人可批准一组查询结果，让同事查看更新后的数据。认证查询和实时共享仍在 beta。以活动收入为例，先统一是否扣除退款、按下单日还是付款日统计，后续生成的图和汇报才有共同依据。<a href="https://claude.com/resources/articles/sheets-whiteboards-data">Claude Data 的查询与共享说明</a></p>
+<h2 id="heading-2">会议助手受到关注，开放状态仍要看官方</h2>
+<p>Axios 将 Meetings 描述为面向 Team 和 Enterprise 的 beta。官方总览截至 11 月 12 日核查时仍写着“coming soon”，表示它会加入通话、记笔记并更新讨论中的文档。这里存在开放口径差异，本文采用当前官方的“即将推出”表述，具体账户能否使用以产品入口为准。<a href="https://www.axios.com/2026/11/10/anthropic-claude-meetings-knowledge-work">Axios 报道</a> · <a href="https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors">Anthropic 当前总览</a></p>
+<p>已公布的可用范围也分几层。白板、表格和 Data 面向付费套餐，支持网页、桌面及移动端。Team 默认开启三项功能；Enterprise 的白板和表格默认关闭，Data 按公告安排在 11 月 19 日默认开启。连接器的新侧栏和完整站点视图面向所有套餐，在网页与桌面端的新 Claude 体验中逐步开放，移动端暂未获得这组新视图。<a href="https://claude.com/resources/articles/sheets-whiteboards-data">各工件开放说明</a> · <a href="https://support.claude.com/en/articles/13454812-use-interactive-connectors-in-claude">连接器帮助页</a></p>
+<p>中国读者还需要结合服务地区理解这些入口。11 月 12 日生效的地区政策覆盖 Claude 应用、API 及授权云平台模型，官方名单列有台湾，未列中国大陆、香港和澳门。功能发布、组织管理员启用和服务资格是实际使用时都要满足的条件。<a href="https://www.anthropic.com/legal/supported-regions">Anthropic 地区政策</a></p>
+<p>这次办公更新值得继续观察的，是团队改过一张白板后，预算表、业务页面和汇报能否跟上同一项决定。把这一段接起来，AI 才能更深入地参与日常协作。判断成效时，文件之间少了多少重复录入、同事能否接着修改，以及每次动作能否清楚审阅，会比演示里一次生成了多少内容更有意义。</p>
+</div>
+<div class="article-likes" data-pagefind-ignore>
+<button id="page-like" class="like-button" type="button" aria-pressed="false" aria-describedby="page-like-message" disabled>
+<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></svg>
+<span id="page-like-label">点赞</span><span id="page-like-count">—</span>
+</button><p id="page-like-message" role="status"></p>
+</div>
+<div class="article-tags" data-pagefind-ignore><a href="https://techman.blog/tags/claude/"># Claude</a><a href="https://techman.blog/tags/ai-agents/"># AI智能体</a><a href="https://techman.blog/tags/anthropic/"># Anthropic</a><a href="https://techman.blog/tags/ai-office/"># AI办公</a></div>
+<nav class="pagination" aria-label="相邻文章" data-pagefind-ignore><a href="https://techman.blog/posts/qwen4-max-preview-token-plan-million-context-november-2026/">← 上一篇</a><a href="https://techman.blog/posts/chatgpt-business-hub-business-agents-shopping-ads-beta-2026/">下一篇 →</a></nav>
+<section class="comments-section" data-pagefind-ignore><h2>评论</h2><div id="comments"></div></section>
+</article>
+
+<div class="article-rail">
+<aside class="toc"><div>本篇目录</div><nav aria-label="文章目录"><a class="level-2" href="#heading">从一个活动方案看这次更新</a><a class="level-2" href="#heading-1">应用打开以后，修改要落在哪里</a><a class="level-2" href="#heading-2">会议助手受到关注，开放状态仍要看官方</a></nav></aside>
+</div>
+
+</main>
+</div>
+<button id="back-to-top" class="back-to-top" type="button" aria-label="返回顶部" title="返回顶部" hidden>
+<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14M12 20V8m-5 5 5-5 5 5"/></svg>
+</button>
+</div>
+
+<footer class="site-footer">
+<nav class="friend-links" aria-label="友情链接"><span class="friend-links-label">友情链接</span><a href="https://goflybit.com/#/register?code=a1WT8VR3" target="_blank" rel="noopener noreferrer">Flybit机场</a><a href="https://99ba.net/#/register?code=5Au1et3w" target="_blank" rel="noopener noreferrer">99吧机场</a></nav>
+<span>© Techman 2026</span>
+</footer>
+
+
+
+<dialog id="search-dialog" class="reader-dialog site-search" aria-labelledby="search-title" data-reader-dialog data-pagefind-ignore>
+<header class="reader-dialog-header"><h2 id="search-title">搜索文章</h2><button class="dialog-close" type="button" data-close-dialog aria-label="关闭搜索" title="关闭搜索">×</button></header>
+<div class="reader-dialog-body">
+
+<div id="site-search-ui" data-module="https://techman.blog/pagefind/pagefind-component-ui.js" data-stylesheet="https://techman.blog/pagefind/pagefind-component-ui.css" hidden>
+
+<pagefind-config bundle-path="https://techman.blog/pagefind/" base-url="https://techman.blog/" lang="zh-cn" no-worker></pagefind-config>
+<pagefind-input placeholder="搜索文章标题或正文"></pagefind-input>
+<pagefind-summary></pagefind-summary>
+<pagefind-results></pagefind-results>
+</div>
+<p id="search-status" class="search-status" role="status">正在加载搜索…</p>
+<button id="search-retry" class="button" type="button" hidden>重新加载</button>
+
+</div>
+</dialog>
+
+<script id="blog-comments-config" type="application/json">{"comments":true,"likes":true,"locale":"zh-CN","pageKey":"/p/fdb9609c-3a69-4c08-b4c7-3fe42d855c74/","pageTitle":"Claude 新增协作表格和白板，团队可以直接和 AI 改同一份文件","server":"https://upfqpobmiewm.sealosgzg.site","site":"xblog-779c4c70-8e76-4b56-8ee3-5b99bbc44ef2","views":true,"viewsBase":0}</script>
+
+</body>
+</html>
