@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="default">
+
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gemini 4 Live 开口只需 0.39 秒，为什么听同传还会慢半句？ · 科技狂人</title>
+<meta name="description" content="解读 Gemini 4 Live 与 Live Translate 的延迟评测，区分 0.39 秒语音首响、1.83 秒起译及连续同传的逐词滞后，梳理 Google 翻译和 Meet 的使用条件。">
+<meta name="keywords" content="Gemini 4 Live,Gemini 4 Live Translate,谷歌实时翻译,语音延迟,Google Meet,同声传译">
+<meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://techman.blog/posts/gemini-4-live-translate-first-audio-and-translation-delay/">
+<meta property="og:title" content="Gemini 4 Live 开口只需 0.39 秒，为什么听同传还会慢半句？">
+<meta property="og:description" content="解读 Gemini 4 Live 与 Live Translate 的延迟评测，区分 0.39 秒语音首响、1.83 秒起译及连续同传的逐词滞后，梳理 Google 翻译和 Meet 的使用条件。">
+<meta property="og:url" content="https://techman.blog/posts/gemini-4-live-translate-first-audio-and-translation-delay/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="科技狂人">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://techman.blog/assets/media/a52482fe-a306-4665-a153-332b4be163cd.png"><meta property="og:image:alt" content="科技狂人">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Gemini 4 Live 开口只需 0.39 秒，为什么听同传还会慢半句？">
+<meta name="twitter:description" content="解读 Gemini 4 Live 与 Live Translate 的延迟评测，区分 0.39 秒语音首响、1.83 秒起译及连续同传的逐词滞后，梳理 Google 翻译和 Meet 的使用条件。">
+<meta name="twitter:image" content="https://techman.blog/assets/media/a52482fe-a306-4665-a153-332b4be163cd.png">
+<meta name="author" content="狂人哥"><meta property="article:published_time" content="2026-12-03T08:03:48&#43;08:00"><meta property="article:modified_time" content="2026-12-03T08:03:49&#43;08:00"><meta property="article:tag" content="Gemini"><meta property="article:tag" content="AI语音">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://techman.blog/posts/gemini-4-live-translate-first-audio-and-translation-delay/#article","@type":"BlogPosting","author":{"@type":"Person","name":"狂人哥"},"dateModified":"2026-12-03T08:03:49+08:00","datePublished":"2026-12-03T08:03:48+08:00","description":"解读 Gemini 4 Live 与 Live Translate 的延迟评测，区分 0.39 秒语音首响、1.83 秒起译及连续同传的逐词滞后，梳理 Google 翻译和 Meet 的使用条件。","headline":"Gemini 4 Live 开口只需 0.39 秒，为什么听同传还会慢半句？","inLanguage":"zh-CN","mainEntityOfPage":{"@id":"https://techman.blog/posts/gemini-4-live-translate-first-audio-and-translation-delay/","@type":"WebPage"},"url":"https://techman.blog/posts/gemini-4-live-translate-first-audio-and-translation-delay/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://techman.blog/","name":"科技狂人","position":1},{"@type":"ListItem","item":"https://techman.blog/posts/gemini-4-live-translate-first-audio-and-translation-delay/","name":"Gemini 4 Live 开口只需 0.39 秒，为什么听同传还会慢半句？","position":2}]}]}</script>
+
+<script>(()=>{let mode='system';try{const saved=localStorage.getItem('reader-theme');if(['system','light','dark'].includes(saved))mode=saved}catch{}const root=document.documentElement;root.dataset.colorMode=mode;root.classList.toggle('dark',mode==='dark'||(mode==='system'&&matchMedia('(prefers-color-scheme: dark)').matches))})();</script>
+<link rel="stylesheet" href="https://techman.blog/assets/theme/style.css">
+<link rel="stylesheet" href="https://techman.blog/assets/theme/advertisements.css">
+<link rel="stylesheet" href="https://techman.blog/assets/theme/search.css"><script defer src="https://techman.blog/assets/theme/search.js"></script>
+
+<link rel="stylesheet" href="https://techman.blog/assets/theme/viewer.css">
+<link rel="stylesheet" href="https://techman.blog/assets/theme/reader.css">
+<link rel="icon" href="https://techman.blog/assets/media/a52482fe-a306-4665-a153-332b4be163cd.png">
+<link rel="stylesheet" href="https://techman.blog/assets/theme/artalk.css"><script defer src="https://techman.blog/assets/theme/artalk.js"></script>
+<script defer src="https://techman.blog/assets/theme/theme.js"></script>
+<script defer src="https://techman.blog/assets/theme/reader.js"></script>
+<script defer src="https://techman.blog/assets/theme/viewer.js"></script>
+<script defer src="https://techman.blog/assets/theme/image-viewer.js"></script>
+
+<script defer src="https://techman.blog/assets/theme/interactions.js"></script>
+
+<meta name="msvalidate.01" content="2E98BBEC61E7FACB09A1D966B3AA1A84" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HWDB9J6RQS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-HWDB9J6RQS');
+</script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "ugvntaboy2");
+</script>
+
+<script defer src="https://techman.blog/assets/xblog/google-analytics.js" data-xblog-google-analytics="G-HWDB9J6RQS" data-site-hosts="techman.blog,www.techman.blog"></script></head>
+
+<body class="reader-page article-page">
+
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site-header">
+<div class="header-inner">
+<a class="brand" href="https://techman.blog/"><img src="https://techman.blog/assets/media/a52482fe-a306-4665-a153-332b4be163cd.png" alt="" width="38" height="38"><span>科技狂人</span></a>
+<nav id="site-navigation" aria-label="站点导航"><a href="https://techman.blog/">首页</a><a href="https://techman.blog/categories/aps/">机场推荐</a><a href="https://techman.blog/categories/news/">最新动态</a><a href="https://techman.blog/categories/docs/">使用教程</a><a href="https://techman.blog/categories/si/">SI&amp;AI资讯</a><a href="https://techman.blog/categories/qs/">常见问题</a></nav>
+<a class="search-toggle" href="https://techman.blog/search/" data-open-dialog="search-dialog" aria-haspopup="dialog" aria-controls="search-dialog" aria-label="搜索" title="搜索"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a>
+<button id="theme-mode" class="theme-toggle theme-cycle" type="button" aria-label="明暗模式：跟随系统，点击切换为明亮" title="跟随系统 · 点击切换为明亮">
+<svg class="theme-icon-system" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>
+<svg class="theme-icon-moon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 15.5A8.5 8.5 0 0 1 8.5 3.8 8.5 8.5 0 1 0 20.2 15.5Z"/></svg>
+<svg class="theme-icon-sun" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+<span id="theme-mode-status" class="visually-hidden" role="status" aria-live="polite"></span>
+<button id="menu-toggle" class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="打开菜单" title="打开菜单">
+<svg class="menu-icon-open" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+<svg class="menu-icon-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
+</button>
+</div>
+</header>
+
+<div class="page-viewport article-viewport"><div class="page-scroll article-scroll">
+<main id="main" tabindex="-1" class="shell article-shell" data-has-toc="true">
+
+<nav class="breadcrumbs" aria-label="面包屑导航"><ol><li><a href="https://techman.blog/">科技狂人</a></li><li><span aria-current="page">Gemini 4 Live 开口只需 0.39 秒，为什么听同传还会慢半句？</span></li></ol></nav>
+
+
+
+<article data-pagefind-body>
+<header class="article-header">
+<div class="eyebrow" data-pagefind-ignore>文章</div>
+<h1 data-pagefind-meta="title">Gemini 4 Live 开口只需 0.39 秒，为什么听同传还会慢半句？</h1>
+<div class="metadata" data-pagefind-ignore><span>狂人哥</span><time datetime="2026-12-03T08:03:48&#43;08:00">2026-12-03</time><span><span id="page-views">—</span> 次阅读</span></div>
+<div class="chips" data-pagefind-ignore><a href="https://techman.blog/categories/si/">SI&amp;AI资讯</a></div>
+</header>
+<div class="prose"><p>在国外问路，你可能最想听到耳机里赶快传来第一句译音；听一场外语演讲，你更关心的是，讲者已经翻到下一张图，耳机里还在讲哪一张。Google 在北京时间 12 月 3 日凌晨发布 Gemini 4 Live 和 Gemini 4 Live Translate。这次更新对两种场景的帮助并不一样。按 Google 公布的数据，新版同传起声比前代早了 1.37 秒，但说话人连续讲下去时，译词平均落在原词后面的时间反而增加了 0.81 秒。<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/">Google 发布公告</a></p>
+<h2 id="039-">0.39 秒听到的是谁的声音？</h2>
+<p>这个最显眼的数字来自负责和人对话的 <strong>Gemini 4 Live</strong>。在 DeepMind 公布的语音测试中，它发出第一段回复音频用时 0.39 秒，上一代 Gemini 3.8 Live 用时 1.18 秒。用语音助手时，停顿超过一秒，很容易让人犹豫要不要把问题再说一遍。模型早点出声，首先解决的是这种轮到谁说话的不确定感。<a href="https://storage.googleapis.com/deepmind-media/gemini/gemini-4-live-model-evaluation.pdf">语音对话评测报告</a></p>
+<p>拿查询日程举例。假设你问“周四下午还有哪一小时能开会”，助手可以先应声，再到日历里查空档。你听见它接话时，查询可能还没结束。Google 明确说，涉及多步工具调用的请求可以一边应答、一边在后台处理。因此，读这张成绩表时，要看计时停在“第一段音频”还是“用户拿到了答案”。如果想知道这款助手能不能更快订好会议，还需要测量后者。<a href="https://deepmind.google/models/model-cards/gemini-4-audio/">Gemini 4 Audio 模型卡</a> · <a href="https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/">Ars Technica 发布报道</a></p>
+<h2 id="heading">同传的两只秒表，走出了不同结果</h2>
+<p>真正负责把一种语言说成另一种语言的是 <strong>Gemini 4 Live Translate</strong>。它有自己的前代基线 Gemini 3.5 Live Translate。DeepMind 用同一组录音考察了两个问题，一个看翻译何时开始，另一个看翻译开始后能跟多紧。<a href="https://storage.googleapis.com/deepmind-media/gemini/gemini-4-live-translate-model-evaluation.pdf">实时翻译评测及方法</a></p>
+<p>第一只秒表从录音里有人开口时启动，到译音第一次响起时停止。旧版是 <strong>3.20 秒</strong>，新版是 <strong>1.83 秒</strong>，这段等待缩短了约 43%。第二只秒表则把原话里的词和译文中对应的词对齐，量的是原词说完后多久才开始说它的译词，再取平均。按这个指标，旧版为 <strong>4.00 秒</strong>，新版为 <strong>4.81 秒</strong>。</p>
+<p><img src="https://techman.blog/assets/media/f24f9bf4-8bfd-4a68-9405-19e21e640c6c.png" alt="同传起译时间由 3.20 秒降到 1.83 秒，逐词平均滞后由 4.00 秒增至 4.81 秒"></p>
+<p><em>科技狂人根据 Google DeepMind 的评测表制图，2026 年 12 月 3 日核查。图中两组数值均来自 Live Translate 新旧版本的对照测试。<a href="https://storage.googleapis.com/deepmind-media/gemini/gemini-4-live-translate-model-evaluation.pdf">原始数据</a></em></p>
+<p>想象讲者说“列车改在七号站台发车”，系统很快就开始播报“列车改在……”，听者却要等到“七号”才知道该往哪儿走。更早听见第一句，和更早获得那条关键信息，是可以分别测量的两件事。这也解释了为何一句“延迟近乎减半”描述问路时的开场还算贴切，用来预估整场演讲就会误导。</p>
+<p>译文质量也值得一起看。在相同测试中，自动翻译质量评分从 0.54 提高到 0.64，量表上限为 1。研发团队共用了 1,500 段语音、12 个有方向的语言组合，包括中文译英语。Google 为产品公布的覆盖范围是 70 多种语言；评测没有逐一测遍这些语言，也无法给出某一场中英会议会慢多少秒的承诺。</p>
+<h2 id="heading-1">手机听译和线上开会，入口各有条件</h2>
+<p>跟助手聊天，可以在手机的 Gemini 应用打开 Live；想听别人刚才那句话的中文译音，对应的是 <strong>Google 翻译</strong>里的实时翻译。新版正向全球 Android 和 iOS 翻译应用推送，普通耳机就能听，不需要等配套眼镜上市。Google 翻译在安卓端还区分了适合持续听讲的“聆听”模式和适合两人轮流说话的“对话”模式。<a href="https://support.google.com/gemini/answer/15274899?hl=zh-Hans">Gemini Live 帮助</a> · <a href="https://support.google.com/translate/answer/6142474?co=GENIE.Platform%3DAndroid&amp;hl=zh-Hans">Google 翻译帮助</a></p>
+<p>线上会议走的是 <strong>Google Meet 的语音翻译</strong>。预约会议看主持人的套餐资格，直接通话则至少需要一位参与者符合条件。Meet 帮助页还列出了每场的时长限制，例如 Google AI Pro 为 90 分钟、Google AI Ultra 为 8 小时。团队要安排一整天的双语活动时，这项限制比模型能用多少种语言更直接。开发者在 Google AI Studio 和 Gemini Live API 里则能分别选择对话或翻译模型。此前 <a href="/posts/gemini-4-argon-global-rollout-api-pricing-2026">Gemini 4 Argon 的应用与 API 开放节奏</a>也有类似的入口差异。<a href="https://support.google.com/meet/answer/16221730">Meet 语音翻译条件</a></p>
+<p>对偶尔问路的人，更快响起的第一句译音是实实在在的改善；对靠耳机跟讲座、等数字做记录的人，更有用的检验方法，是听到关键数字时抬头看看，讲者已经说到了哪里。</p>
+</div>
+<div class="article-likes" data-pagefind-ignore>
+<button id="page-like" class="like-button" type="button" aria-pressed="false" aria-describedby="page-like-message" disabled>
+<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></svg>
+<span id="page-like-label">点赞</span><span id="page-like-count">—</span>
+</button><p id="page-like-message" role="status"></p>
+</div>
+<div class="article-tags" data-pagefind-ignore><a href="https://techman.blog/tags/gemini/"># Gemini</a><a href="https://techman.blog/tags/ai-voice/"># AI语音</a></div>
+<nav class="pagination" aria-label="相邻文章" data-pagefind-ignore><a href="https://techman.blog/posts/problems/">← 上一篇</a><a href="https://techman.blog/posts/amazon-ergo-open-weights-bedrock-pricing-self-hosting/">下一篇 →</a></nav>
+<section class="comments-section" data-pagefind-ignore><h2>评论</h2><div id="comments"></div></section>
+</article>
+
+<div class="article-rail">
+<aside class="toc"><div>本篇目录</div><nav aria-label="文章目录"><a class="level-2" href="#039-">0.39 秒听到的是谁的声音？</a><a class="level-2" href="#heading">同传的两只秒表，走出了不同结果</a><a class="level-2" href="#heading-1">手机听译和线上开会，入口各有条件</a></nav></aside>
+</div>
+
+</main>
+</div>
+<button id="back-to-top" class="back-to-top" type="button" aria-label="返回顶部" title="返回顶部" hidden>
+<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14M12 20V8m-5 5 5-5 5 5"/></svg>
+</button>
+</div>
+
+<footer class="site-footer">
+<nav class="friend-links" aria-label="友情链接"><span class="friend-links-label">友情链接</span><a href="https://goflybit.com/#/register?code=a1WT8VR3" target="_blank" rel="noopener noreferrer">Flybit机场</a><a href="https://99ba.net/#/register?code=5Au1et3w" target="_blank" rel="noopener noreferrer">99吧机场</a></nav>
+<span>© Techman 2026</span>
+</footer>
+
+
+
+<dialog id="search-dialog" class="reader-dialog site-search" aria-labelledby="search-title" data-reader-dialog data-pagefind-ignore>
+<header class="reader-dialog-header"><h2 id="search-title">搜索文章</h2><button class="dialog-close" type="button" data-close-dialog aria-label="关闭搜索" title="关闭搜索">×</button></header>
+<div class="reader-dialog-body">
+
+<div id="site-search-ui" data-module="https://techman.blog/pagefind/pagefind-component-ui.js" data-stylesheet="https://techman.blog/pagefind/pagefind-component-ui.css" hidden>
+
+<pagefind-config bundle-path="https://techman.blog/pagefind/" base-url="https://techman.blog/" lang="zh-cn" no-worker></pagefind-config>
+<pagefind-input placeholder="搜索文章标题或正文"></pagefind-input>
+<pagefind-summary></pagefind-summary>
+<pagefind-results></pagefind-results>
+</div>
+<p id="search-status" class="search-status" role="status">正在加载搜索…</p>
+<button id="search-retry" class="button" type="button" hidden>重新加载</button>
+
+</div>
+</dialog>
+
+<script id="blog-comments-config" type="application/json">{"comments":true,"likes":true,"locale":"zh-CN","pageKey":"/p/4093537f-e2e2-4115-84f1-609e17ddf3f7/","pageTitle":"Gemini 4 Live 开口只需 0.39 秒，为什么听同传还会慢半句？","server":"https://upfqpobmiewm.sealosgzg.site","site":"xblog-779c4c70-8e76-4b56-8ee3-5b99bbc44ef2","views":true,"viewsBase":0}</script>
+
+</body>
+</html>
