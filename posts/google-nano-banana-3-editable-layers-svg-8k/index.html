@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="default">
+
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google 发布 Nano Banana 3：一张平面图拆开后，哪些部分还能改？ · 科技狂人</title>
+<meta name="description" content="Google Nano Banana 3 支持局部改图、透明 PNG 和可编辑 SVG。通过官方分层演示和第三方实测，了解 Gemini、Flow 和 API 的入口区别，以及原生 2K 与超分 8K 的交付边界。">
+<meta name="keywords" content="Nano Banana 3,Google Gemini,AI图像编辑,分层编辑,透明PNG,可编辑SVG,Google Flow,8K超分">
+<meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://techman.blog/posts/google-nano-banana-3-editable-layers-svg-8k/">
+<meta property="og:title" content="Google 发布 Nano Banana 3：一张平面图拆开后，哪些部分还能改？">
+<meta property="og:description" content="Google Nano Banana 3 支持局部改图、透明 PNG 和可编辑 SVG。通过官方分层演示和第三方实测，了解 Gemini、Flow 和 API 的入口区别，以及原生 2K 与超分 8K 的交付边界。">
+<meta property="og:url" content="https://techman.blog/posts/google-nano-banana-3-editable-layers-svg-8k/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="科技狂人">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://techman.blog/assets/media/a52482fe-a306-4665-a153-332b4be163cd.png"><meta property="og:image:alt" content="科技狂人">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Google 发布 Nano Banana 3：一张平面图拆开后，哪些部分还能改？">
+<meta name="twitter:description" content="Google Nano Banana 3 支持局部改图、透明 PNG 和可编辑 SVG。通过官方分层演示和第三方实测，了解 Gemini、Flow 和 API 的入口区别，以及原生 2K 与超分 8K 的交付边界。">
+<meta name="twitter:image" content="https://techman.blog/assets/media/a52482fe-a306-4665-a153-332b4be163cd.png">
+<meta name="author" content="狂人哥"><meta property="article:published_time" content="2026-12-09T08:00:51&#43;08:00"><meta property="article:modified_time" content="2026-12-09T08:00:52&#43;08:00"><meta property="article:tag" content="Gemini"><meta property="article:tag" content="AI图像生成">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://techman.blog/posts/google-nano-banana-3-editable-layers-svg-8k/#article","@type":"BlogPosting","author":{"@type":"Person","name":"狂人哥"},"dateModified":"2026-12-09T08:00:52+08:00","datePublished":"2026-12-09T08:00:51+08:00","description":"Google Nano Banana 3 支持局部改图、透明 PNG 和可编辑 SVG。通过官方分层演示和第三方实测，了解 Gemini、Flow 和 API 的入口区别，以及原生 2K 与超分 8K 的交付边界。","headline":"Google 发布 Nano Banana 3：一张平面图拆开后，哪些部分还能改？","inLanguage":"zh-CN","mainEntityOfPage":{"@id":"https://techman.blog/posts/google-nano-banana-3-editable-layers-svg-8k/","@type":"WebPage"},"url":"https://techman.blog/posts/google-nano-banana-3-editable-layers-svg-8k/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://techman.blog/","name":"科技狂人","position":1},{"@type":"ListItem","item":"https://techman.blog/posts/google-nano-banana-3-editable-layers-svg-8k/","name":"Google 发布 Nano Banana 3：一张平面图拆开后，哪些部分还能改？","position":2}]}]}</script>
+
+<script>(()=>{let mode='system';try{const saved=localStorage.getItem('reader-theme');if(['system','light','dark'].includes(saved))mode=saved}catch{}const root=document.documentElement;root.dataset.colorMode=mode;root.classList.toggle('dark',mode==='dark'||(mode==='system'&&matchMedia('(prefers-color-scheme: dark)').matches))})();</script>
+<link rel="stylesheet" href="https://techman.blog/assets/theme/style.css">
+<link rel="stylesheet" href="https://techman.blog/assets/theme/advertisements.css">
+<link rel="stylesheet" href="https://techman.blog/assets/theme/search.css"><script defer src="https://techman.blog/assets/theme/search.js"></script>
+
+<link rel="stylesheet" href="https://techman.blog/assets/theme/viewer.css">
+<link rel="stylesheet" href="https://techman.blog/assets/theme/reader.css">
+<link rel="icon" href="https://techman.blog/assets/media/a52482fe-a306-4665-a153-332b4be163cd.png">
+<link rel="stylesheet" href="https://techman.blog/assets/theme/artalk.css"><script defer src="https://techman.blog/assets/theme/artalk.js"></script>
+<script defer src="https://techman.blog/assets/theme/theme.js"></script>
+<script defer src="https://techman.blog/assets/theme/reader.js"></script>
+<script defer src="https://techman.blog/assets/theme/viewer.js"></script>
+<script defer src="https://techman.blog/assets/theme/image-viewer.js"></script>
+
+<script defer src="https://techman.blog/assets/theme/interactions.js"></script>
+
+<meta name="msvalidate.01" content="2E98BBEC61E7FACB09A1D966B3AA1A84" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HWDB9J6RQS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-HWDB9J6RQS');
+</script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "ugvntaboy2");
+</script>
+
+<script defer src="https://techman.blog/assets/xblog/google-analytics.js" data-xblog-google-analytics="G-HWDB9J6RQS" data-site-hosts="techman.blog,www.techman.blog"></script></head>
+
+<body class="reader-page article-page">
+
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site-header">
+<div class="header-inner">
+<a class="brand" href="https://techman.blog/"><img src="https://techman.blog/assets/media/a52482fe-a306-4665-a153-332b4be163cd.png" alt="" width="38" height="38"><span>科技狂人</span></a>
+<nav id="site-navigation" aria-label="站点导航"><a href="https://techman.blog/">首页</a><a href="https://techman.blog/categories/aps/">机场推荐</a><a href="https://techman.blog/categories/news/">最新动态</a><a href="https://techman.blog/categories/docs/">使用教程</a><a href="https://techman.blog/categories/si/">SI&amp;AI资讯</a><a href="https://techman.blog/categories/qs/">常见问题</a></nav>
+<a class="search-toggle" href="https://techman.blog/search/" data-open-dialog="search-dialog" aria-haspopup="dialog" aria-controls="search-dialog" aria-label="搜索" title="搜索"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a>
+<button id="theme-mode" class="theme-toggle theme-cycle" type="button" aria-label="明暗模式：跟随系统，点击切换为明亮" title="跟随系统 · 点击切换为明亮">
+<svg class="theme-icon-system" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>
+<svg class="theme-icon-moon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 15.5A8.5 8.5 0 0 1 8.5 3.8 8.5 8.5 0 1 0 20.2 15.5Z"/></svg>
+<svg class="theme-icon-sun" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+<span id="theme-mode-status" class="visually-hidden" role="status" aria-live="polite"></span>
+<button id="menu-toggle" class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="打开菜单" title="打开菜单">
+<svg class="menu-icon-open" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+<svg class="menu-icon-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
+</button>
+</div>
+</header>
+
+<div class="page-viewport article-viewport"><div class="page-scroll article-scroll">
+<main id="main" tabindex="-1" class="shell article-shell" data-has-toc="true">
+
+<nav class="breadcrumbs" aria-label="面包屑导航"><ol><li><a href="https://techman.blog/">科技狂人</a></li><li><span aria-current="page">Google 发布 Nano Banana 3：一张平面图拆开后，哪些部分还能改？</span></li></ol></nav>
+
+
+
+<article data-pagefind-body>
+<header class="article-header">
+<div class="eyebrow" data-pagefind-ignore>文章</div>
+<h1 data-pagefind-meta="title">Google 发布 Nano Banana 3：一张平面图拆开后，哪些部分还能改？</h1>
+<div class="metadata" data-pagefind-ignore><span>狂人哥</span><time datetime="2026-12-09T08:00:51&#43;08:00">2026-12-09</time><span><span id="page-views">—</span> 次阅读</span></div>
+<div class="chips" data-pagefind-ignore><a href="https://techman.blog/categories/si/">SI&amp;AI资讯</a></div>
+</header>
+<div class="prose"><p>给海报换个日期，是一句话的事。当你手上只剩一张定稿的 PNG，日期、商品和背景都压在同一张图里，改完还得检查瓶身上的字、模特的脸有没有被顺手改掉。北京时间 12 月 9 日凌晨 1 点，Google 发布 Nano Banana 3，给这个问题增加了一种解法：点选想动的对象，或者让模型把整张图拆开，留到下一次改稿时再用。<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Google 发布公告</a></p>
+<h2 id="heading">把牛仔帽移开，后面的景物从哪里来？</h2>
+<p>Google 的交互演示里，一只手正举着牛仔帽，远处站着一个人。点一下原图，帽子和手在最前面展开，野花、人物、马鞍和岩石分别落在不同的层上，草坡、山脊和天空排在后面。原本在一张图里重叠的东西，现在可以分开看。如果设计师想把人往左挪一点，真正麻烦的是他离开之后，那块地方该露出什么。</p>
+<p><img src="https://techman.blog/assets/media/6aa72b31-363f-41a3-8c66-751f776d4c07.png" alt="Google 官方演示展开九个图层，牛仔帽、人物、草坡和天空前后分开"></p>
+<p>图源为 <a href="https://storage.googleapis.com/deepmind-media/DeepMind.com/Models/nano-banana/layers/index.html">Google DeepMind 的九层交互演示</a>。本文截取展开状态，核查时间为北京时间 2026 年 12 月 9 日。</p>
+<p>普通抠图可以把人物挖走，却会在他原来的位置留下空白。按 Google 的说明，Nano Banana 3 会推测被遮挡的内容并补绘背景，所以换位置时原处仍有连续的草坡。这点适合重排海报构图，也解释了它的局限：原图从未拍到人物背后的那片草，补出来的纹理只能算模型给出的一个合理版本。在商品目录里，模特挪开后露出的瓶身说明，仍然得回到实物图核对。<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Google 的分层与背景补绘说明</a></p>
+<p>第三方媒体 AI for Mortals 做了一张更容易复核的幻灯片，上面有火箭、金币和标题。它通过 Gemini API 点名要四层，拿到了四个与原图同尺寸的文件：一个补好星光的背景，加上留在原位置的火箭、金币和标题。重新叠放后，移动火箭能看到完整的星空。整个拆层过程花了 86 秒。测试中还有个小插曲：模型先前生成幻灯片时自作主张加了一行副标题，拆层很顺利，那行多出来的字仍得由作者发现。<a href="https://www.aiformortals.co/blog/nano-banana-3">查看实测原图与四层拆解</a></p>
+<h2 id="heading-1">客户下周还要改字，今天该交哪个文件？</h2>
+<p><strong>交透明 PNG，拿到的是可以搬动的素材。</strong> Google 的云端文档写明，拆分通常返回一张补绘后的不透明背景，再加三至六张透明前景，位置彼此对齐。前面的九层是发布演示里这张图的结果，不能照着它给每份素材预定层数。如果“周五开售”被拆成一张透明 PNG，可以把整行字从上方拖到下方。要把“周五”改成“周六”，这个文件里的字依然是像素。玻璃、烟雾和水花的透明度也可能不均匀，适合先把素材放到实际使用的底色上看看边缘。<a href="https://docs.cloud.google.com/gemini/platform/models/capabilities/transparent-images">Google Cloud 透明图片与拆层说明</a></p>
+<p><strong>交可编辑的分层 SVG，下一位接手的人可以直接改文字。</strong> 成功生成分层文件时，你会拿到一份含文字对象和位图图层的 SVG，以及一张合成 PNG 预览。Google 的文档也提醒，有时模型只会返回 PNG，交付前要确认确实拿到了 SVG。给客户交活动海报时，可以用预览对版，再让对方在支持 SVG 的编辑器里修改日期、字色或位置，无须为了改一个字重新调用模型。花束、人物这类嵌入的照片依旧由像素组成。放大 SVG 里的标题，编辑器可以重新绘制清晰的字形。同样放大旁边的商品照片，很快就会碰到原有像素数量的上限。<a href="https://docs.cloud.google.com/gemini/platform/models/capabilities/svg-layering">Google Cloud 分层 SVG 格式说明</a></p>
+<p>这也关系到宣传里的 <strong>8K</strong>。Nano Banana 3 的原生输出是 1K 或 2K，4K 和 8K 通过超分辨率得到。若请求的是上述分层 SVG，嵌入其中的位图图层最高为 2K，要求 8K 时放大的是随附的合成 PNG。举个交付时会遇到的情况：8K 海报预览能通过尺寸检查，客户从 SVG 里单抽出那张商品照片，却只能拿到最高 2K 的图层。需要把照片另外印成大幅物料，就该一开始保留高分辨率商品原图。<a href="https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3">开发者指南</a>、<a href="https://docs.cloud.google.com/gemini/platform/models/capabilities/svg-layering">SVG 的图层尺寸上限</a></p>
+<h2 id="heading-2">一次改图，用哪个入口？</h2>
+<p>偶尔要做一张邀请函，在 Gemini 应用里选中对象就能调颜色、修改局部，也可以生成透明背景。Google 表示，该功能面向年满 18 岁的 Gemini 用户逐步开放，用量上限随订阅方案变化。要在可视化界面里拆层或提取 SVG，可以看 Google Flow：模型在 Flow 已支持的市场向网页端和移动端推出，但这次的新图像编辑器和 Flow Tools 只在网页端提供，部分高级能力面向 Google AI Pro 与 Ultra 用户。<a href="https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/">Gemini 应用说明</a>、<a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/">Flow 功能与开放范围</a></p>
+<p>此前科技狂人介绍过 <a href="/posts/qwen-image-2-1-turbo-eight-step-editing-2026">Qwen-Image-2.1-Turbo 如何用八步采样加快改图</a>。那篇关注每次出图需要等多久。Nano Banana 3 给经常返工的人增加了另一个判断标准：把源文件交出去之后，对方能否自己完成下一次修改？临时做一张贴纸，透明 PNG 就够用。每周都要换日期的宣传图，更值得留下一份带可编辑文字的 SVG。</p>
+</div>
+<div class="article-likes" data-pagefind-ignore>
+<button id="page-like" class="like-button" type="button" aria-pressed="false" aria-describedby="page-like-message" disabled>
+<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></svg>
+<span id="page-like-label">点赞</span><span id="page-like-count">—</span>
+</button><p id="page-like-message" role="status"></p>
+</div>
+<div class="article-tags" data-pagefind-ignore><a href="https://techman.blog/tags/gemini/"># Gemini</a><a href="https://techman.blog/tags/ai-image-generation/"># AI图像生成</a></div>
+<nav class="pagination" aria-label="相邻文章" data-pagefind-ignore><a href="https://techman.blog/posts/problems/">← 上一篇</a><a href="https://techman.blog/posts/claude-cryptanalysis-policy-safeguards-opus-fable-mythos-december-2026/">下一篇 →</a></nav>
+<section class="comments-section" data-pagefind-ignore><h2>评论</h2><div id="comments"></div></section>
+</article>
+
+<div class="article-rail">
+<aside class="toc"><div>本篇目录</div><nav aria-label="文章目录"><a class="level-2" href="#heading">把牛仔帽移开，后面的景物从哪里来？</a><a class="level-2" href="#heading-1">客户下周还要改字，今天该交哪个文件？</a><a class="level-2" href="#heading-2">一次改图，用哪个入口？</a></nav></aside>
+</div>
+
+</main>
+</div>
+<button id="back-to-top" class="back-to-top" type="button" aria-label="返回顶部" title="返回顶部" hidden>
+<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14M12 20V8m-5 5 5-5 5 5"/></svg>
+</button>
+</div>
+
+<footer class="site-footer">
+<nav class="friend-links" aria-label="友情链接"><span class="friend-links-label">友情链接</span><a href="https://goflybit.com/#/register?code=a1WT8VR3" target="_blank" rel="noopener noreferrer">Flybit机场</a><a href="https://99ba.net/#/register?code=5Au1et3w" target="_blank" rel="noopener noreferrer">99吧机场</a></nav>
+<span>© Techman 2026</span>
+</footer>
+
+
+
+<dialog id="search-dialog" class="reader-dialog site-search" aria-labelledby="search-title" data-reader-dialog data-pagefind-ignore>
+<header class="reader-dialog-header"><h2 id="search-title">搜索文章</h2><button class="dialog-close" type="button" data-close-dialog aria-label="关闭搜索" title="关闭搜索">×</button></header>
+<div class="reader-dialog-body">
+
+<div id="site-search-ui" data-module="https://techman.blog/pagefind/pagefind-component-ui.js" data-stylesheet="https://techman.blog/pagefind/pagefind-component-ui.css" hidden>
+
+<pagefind-config bundle-path="https://techman.blog/pagefind/" base-url="https://techman.blog/" lang="zh-cn" no-worker></pagefind-config>
+<pagefind-input placeholder="搜索文章标题或正文"></pagefind-input>
+<pagefind-summary></pagefind-summary>
+<pagefind-results></pagefind-results>
+</div>
+<p id="search-status" class="search-status" role="status">正在加载搜索…</p>
+<button id="search-retry" class="button" type="button" hidden>重新加载</button>
+
+</div>
+</dialog>
+
+<script id="blog-comments-config" type="application/json">{"comments":true,"likes":true,"locale":"zh-CN","pageKey":"/p/54c44bf8-5c30-4dfe-af78-1a756430904a/","pageTitle":"Google 发布 Nano Banana 3：一张平面图拆开后，哪些部分还能改？","server":"https://upfqpobmiewm.sealosgzg.site","site":"xblog-779c4c70-8e76-4b56-8ee3-5b99bbc44ef2","views":true,"viewsBase":0}</script>
+
+</body>
+</html>
