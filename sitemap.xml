@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://techman.blog/</loc>
-    <lastmod>2026-12-09T00:00:58Z</lastmod>
+    <lastmod>2026-12-10T00:13:21Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/categories/aps/</loc>
@@ -22,55 +22,59 @@
   </url>
   <url>
     <loc>https://techman.blog/categories/si/</loc>
-    <lastmod>2026-12-09T00:00:58Z</lastmod>
+    <lastmod>2026-12-10T00:13:21Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/categories/si/page/2/</loc>
-    <lastmod>2026-12-09T00:00:58Z</lastmod>
+    <lastmod>2026-12-10T00:13:21Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/categories/si/page/3/</loc>
-    <lastmod>2026-12-09T00:00:58Z</lastmod>
+    <lastmod>2026-12-10T00:13:21Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/categories/si/page/4/</loc>
-    <lastmod>2026-12-09T00:00:58Z</lastmod>
+    <lastmod>2026-12-10T00:13:21Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/categories/si/page/5/</loc>
-    <lastmod>2026-12-09T00:00:58Z</lastmod>
+    <lastmod>2026-12-10T00:13:21Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/categories/si/page/6/</loc>
-    <lastmod>2026-12-09T00:00:58Z</lastmod>
+    <lastmod>2026-12-10T00:13:21Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/categories/si/page/7/</loc>
-    <lastmod>2026-12-09T00:00:52Z</lastmod>
+    <lastmod>2026-12-10T00:13:21Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/page/2/</loc>
-    <lastmod>2026-12-09T00:00:58Z</lastmod>
+    <lastmod>2026-12-10T00:13:21Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/page/3/</loc>
-    <lastmod>2026-12-09T00:00:58Z</lastmod>
+    <lastmod>2026-12-10T00:13:21Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/page/4/</loc>
-    <lastmod>2026-12-09T00:00:58Z</lastmod>
+    <lastmod>2026-12-10T00:13:21Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/page/5/</loc>
-    <lastmod>2026-12-09T00:00:58Z</lastmod>
+    <lastmod>2026-12-10T00:13:21Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/page/6/</loc>
-    <lastmod>2026-12-09T00:00:58Z</lastmod>
+    <lastmod>2026-12-10T00:13:21Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/page/7/</loc>
-    <lastmod>2026-12-09T00:00:58Z</lastmod>
+    <lastmod>2026-12-10T00:13:21Z</lastmod>
+  </url>
+  <url>
+    <loc>https://techman.blog/page/8/</loc>
+    <lastmod>2026-12-10T00:13:10Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/posts/1761586687730/</loc>
@@ -83,6 +87,10 @@
   <url>
     <loc>https://techman.blog/posts/1762842876489/</loc>
     <lastmod>2026-10-09T00:15:01Z</lastmod>
+  </url>
+  <url>
+    <loc>https://techman.blog/posts/alibaba-enterprise-ai-unit-qwenwork-dingtalk-qoder-lingyang-2026/</loc>
+    <lastmod>2026-12-10T00:12:17Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/posts/amazon-ergo-open-weights-bedrock-pricing-self-hosting/</loc>
@@ -306,7 +314,7 @@
   </url>
   <url>
     <loc>https://techman.blog/posts/google-nano-banana-3-editable-layers-svg-8k/</loc>
-    <lastmod>2026-12-09T00:00:52Z</lastmod>
+    <lastmod>2026-12-10T00:13:21Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/posts/google-schools-ai-opt-in-search-guided-learning-policy-2026/</loc>
@@ -315,6 +323,10 @@
   <url>
     <loc>https://techman.blog/posts/google-tpu-oracle-cloud-oci-2027-compute-choice-2026/</loc>
     <lastmod>2026-10-29T00:13:35Z</lastmod>
+  </url>
+  <url>
+    <loc>https://techman.blog/posts/google-workspace-gemini-agent-rollout-claude-billing-december-2026/</loc>
+    <lastmod>2026-12-10T00:13:10Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/posts/gpt-5-5-retirement-october-2026/</loc>
@@ -421,6 +433,10 @@
     <lastmod>2026-10-31T05:44:47Z</lastmod>
   </url>
   <url>
+    <loc>https://techman.blog/posts/openai-chatgpt-codex-inference-water-use-median-grid/</loc>
+    <lastmod>2026-12-10T00:13:03Z</lastmod>
+  </url>
+  <url>
     <loc>https://techman.blog/posts/openai-false-front-ai-influence-fake-bylines-2026/</loc>
     <lastmod>2026-10-11T00:10:00Z</lastmod>
   </url>
@@ -430,7 +446,7 @@
   </url>
   <url>
     <loc>https://techman.blog/posts/problems/</loc>
-    <lastmod>2026-12-09T00:00:58Z</lastmod>
+    <lastmod>2026-12-10T00:13:21Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/posts/qwen-3-8-omni-agent-news/</loc>
@@ -514,19 +530,19 @@
   </url>
   <url>
     <loc>https://techman.blog/tags/ai-agents/</loc>
-    <lastmod>2026-12-09T00:00:58Z</lastmod>
+    <lastmod>2026-12-10T00:13:21Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/tags/ai-agents/page/2/</loc>
-    <lastmod>2026-12-09T00:00:58Z</lastmod>
+    <lastmod>2026-12-10T00:13:21Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/tags/ai-agents/page/3/</loc>
-    <lastmod>2026-12-09T00:00:58Z</lastmod>
+    <lastmod>2026-12-10T00:13:21Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/tags/ai-business/</loc>
-    <lastmod>2026-12-08T00:02:39Z</lastmod>
+    <lastmod>2026-12-10T00:13:21Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/tags/ai-coding/</loc>
@@ -550,7 +566,7 @@
   </url>
   <url>
     <loc>https://techman.blog/tags/ai-infrastructure/</loc>
-    <lastmod>2026-12-02T17:30:20Z</lastmod>
+    <lastmod>2026-12-10T00:13:21Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/tags/ai-memory/</loc>
@@ -574,7 +590,7 @@
   </url>
   <url>
     <loc>https://techman.blog/tags/ai-office/</loc>
-    <lastmod>2026-12-02T00:10:09Z</lastmod>
+    <lastmod>2026-12-10T00:13:21Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/tags/ai-search/</loc>
@@ -610,7 +626,7 @@
   </url>
   <url>
     <loc>https://techman.blog/tags/chatgpt/</loc>
-    <lastmod>2026-11-11T00:13:21Z</lastmod>
+    <lastmod>2026-12-10T00:13:21Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/tags/claude-cowork/</loc>
@@ -638,7 +654,7 @@
   </url>
   <url>
     <loc>https://techman.blog/tags/codex/</loc>
-    <lastmod>2026-11-02T00:14:45Z</lastmod>
+    <lastmod>2026-12-10T00:13:21Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/tags/confidential-computing/</loc>
@@ -670,7 +686,7 @@
   </url>
   <url>
     <loc>https://techman.blog/tags/gemini/</loc>
-    <lastmod>2026-12-09T00:00:58Z</lastmod>
+    <lastmod>2026-12-10T00:13:21Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/tags/gemma/</loc>
@@ -690,7 +706,7 @@
   </url>
   <url>
     <loc>https://techman.blog/tags/google-cloud/</loc>
-    <lastmod>2026-10-29T00:13:44Z</lastmod>
+    <lastmod>2026-12-10T00:13:21Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/tags/grok/</loc>
@@ -742,7 +758,7 @@
   </url>
   <url>
     <loc>https://techman.blog/tags/openai/</loc>
-    <lastmod>2026-12-06T00:08:54Z</lastmod>
+    <lastmod>2026-12-10T00:13:21Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/tags/physics-ai/</loc>
@@ -750,7 +766,7 @@
   </url>
   <url>
     <loc>https://techman.blog/tags/qwen/</loc>
-    <lastmod>2026-12-06T00:08:54Z</lastmod>
+    <lastmod>2026-12-10T00:13:21Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/tags/reflection/</loc>
