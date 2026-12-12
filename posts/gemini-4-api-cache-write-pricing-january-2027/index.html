@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="default">
+
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gemini 4 缓存写入要加价 25%，同一份手册问几次才划算？ · 科技狂人</title>
+<meta name="description" content="Google 将调整 Gemini 4 API 缓存计价。以 Carbon 标准档十万 token 为例，解释 1.25 倍写入、95% 读取折扣、五分钟有效期及两种 API 的退出设置。">
+<meta name="keywords" content="Gemini 4 缓存,Gemini API 定价,Google Gemini 4 Carbon,缓存写入,提示缓存,API 成本">
+<meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://techman.blog/posts/gemini-4-api-cache-write-pricing-january-2027/">
+<meta property="og:title" content="Gemini 4 缓存写入要加价 25%，同一份手册问几次才划算？">
+<meta property="og:description" content="Google 将调整 Gemini 4 API 缓存计价。以 Carbon 标准档十万 token 为例，解释 1.25 倍写入、95% 读取折扣、五分钟有效期及两种 API 的退出设置。">
+<meta property="og:url" content="https://techman.blog/posts/gemini-4-api-cache-write-pricing-january-2027/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="科技狂人">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://techman.blog/assets/media/a52482fe-a306-4665-a153-332b4be163cd.png"><meta property="og:image:alt" content="科技狂人">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Gemini 4 缓存写入要加价 25%，同一份手册问几次才划算？">
+<meta name="twitter:description" content="Google 将调整 Gemini 4 API 缓存计价。以 Carbon 标准档十万 token 为例，解释 1.25 倍写入、95% 读取折扣、五分钟有效期及两种 API 的退出设置。">
+<meta name="twitter:image" content="https://techman.blog/assets/media/a52482fe-a306-4665-a153-332b4be163cd.png">
+<meta name="author" content="狂人哥"><meta property="article:published_time" content="2026-12-12T08:07:43&#43;08:00"><meta property="article:modified_time" content="2026-12-12T08:07:44&#43;08:00"><meta property="article:tag" content="Gemini"><meta property="article:tag" content="AI智能体"><meta property="article:tag" content="AI编程">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://techman.blog/posts/gemini-4-api-cache-write-pricing-january-2027/#article","@type":"BlogPosting","author":{"@type":"Person","name":"狂人哥"},"dateModified":"2026-12-12T08:07:44+08:00","datePublished":"2026-12-12T08:07:43+08:00","description":"Google 将调整 Gemini 4 API 缓存计价。以 Carbon 标准档十万 token 为例，解释 1.25 倍写入、95% 读取折扣、五分钟有效期及两种 API 的退出设置。","headline":"Gemini 4 缓存写入要加价 25%，同一份手册问几次才划算？","inLanguage":"zh-CN","mainEntityOfPage":{"@id":"https://techman.blog/posts/gemini-4-api-cache-write-pricing-january-2027/","@type":"WebPage"},"url":"https://techman.blog/posts/gemini-4-api-cache-write-pricing-january-2027/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://techman.blog/","name":"科技狂人","position":1},{"@type":"ListItem","item":"https://techman.blog/posts/gemini-4-api-cache-write-pricing-january-2027/","name":"Gemini 4 缓存写入要加价 25%，同一份手册问几次才划算？","position":2}]}]}</script>
+
+<script>(()=>{let mode='system';try{const saved=localStorage.getItem('reader-theme');if(['system','light','dark'].includes(saved))mode=saved}catch{}const root=document.documentElement;root.dataset.colorMode=mode;root.classList.toggle('dark',mode==='dark'||(mode==='system'&&matchMedia('(prefers-color-scheme: dark)').matches))})();</script>
+<link rel="stylesheet" href="https://techman.blog/assets/theme/style.css">
+<link rel="stylesheet" href="https://techman.blog/assets/theme/advertisements.css">
+<link rel="stylesheet" href="https://techman.blog/assets/theme/search.css"><script defer src="https://techman.blog/assets/theme/search.js"></script>
+
+<link rel="stylesheet" href="https://techman.blog/assets/theme/viewer.css">
+<link rel="stylesheet" href="https://techman.blog/assets/theme/reader.css">
+<link rel="icon" href="https://techman.blog/assets/media/a52482fe-a306-4665-a153-332b4be163cd.png">
+<link rel="stylesheet" href="https://techman.blog/assets/theme/artalk.css"><script defer src="https://techman.blog/assets/theme/artalk.js"></script>
+<script defer src="https://techman.blog/assets/theme/theme.js"></script>
+<script defer src="https://techman.blog/assets/theme/reader.js"></script>
+<script defer src="https://techman.blog/assets/theme/viewer.js"></script>
+<script defer src="https://techman.blog/assets/theme/image-viewer.js"></script>
+
+<script defer src="https://techman.blog/assets/theme/interactions.js"></script>
+
+<meta name="msvalidate.01" content="2E98BBEC61E7FACB09A1D966B3AA1A84" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HWDB9J6RQS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-HWDB9J6RQS');
+</script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "ugvntaboy2");
+</script>
+
+<script defer src="https://techman.blog/assets/xblog/google-analytics.js" data-xblog-google-analytics="G-HWDB9J6RQS" data-site-hosts="techman.blog,www.techman.blog"></script></head>
+
+<body class="reader-page article-page">
+
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site-header">
+<div class="header-inner">
+<a class="brand" href="https://techman.blog/"><img src="https://techman.blog/assets/media/a52482fe-a306-4665-a153-332b4be163cd.png" alt="" width="38" height="38"><span>科技狂人</span></a>
+<nav id="site-navigation" aria-label="站点导航"><a href="https://techman.blog/">首页</a><a href="https://techman.blog/categories/aps/">机场推荐</a><a href="https://techman.blog/categories/news/">最新动态</a><a href="https://techman.blog/categories/docs/">使用教程</a><a href="https://techman.blog/categories/si/">SI&amp;AI资讯</a><a href="https://techman.blog/categories/qs/">常见问题</a></nav>
+<a class="search-toggle" href="https://techman.blog/search/" data-open-dialog="search-dialog" aria-haspopup="dialog" aria-controls="search-dialog" aria-label="搜索" title="搜索"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a>
+<button id="theme-mode" class="theme-toggle theme-cycle" type="button" aria-label="明暗模式：跟随系统，点击切换为明亮" title="跟随系统 · 点击切换为明亮">
+<svg class="theme-icon-system" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>
+<svg class="theme-icon-moon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 15.5A8.5 8.5 0 0 1 8.5 3.8 8.5 8.5 0 1 0 20.2 15.5Z"/></svg>
+<svg class="theme-icon-sun" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+<span id="theme-mode-status" class="visually-hidden" role="status" aria-live="polite"></span>
+<button id="menu-toggle" class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="打开菜单" title="打开菜单">
+<svg class="menu-icon-open" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+<svg class="menu-icon-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
+</button>
+</div>
+</header>
+
+<div class="page-viewport article-viewport"><div class="page-scroll article-scroll">
+<main id="main" tabindex="-1" class="shell article-shell" data-has-toc="true">
+
+<nav class="breadcrumbs" aria-label="面包屑导航"><ol><li><a href="https://techman.blog/">科技狂人</a></li><li><span aria-current="page">Gemini 4 缓存写入要加价 25%，同一份手册问几次才划算？</span></li></ol></nav>
+
+
+
+<article data-pagefind-body>
+<header class="article-header">
+<div class="eyebrow" data-pagefind-ignore>文章</div>
+<h1 data-pagefind-meta="title">Gemini 4 缓存写入要加价 25%，同一份手册问几次才划算？</h1>
+<div class="metadata" data-pagefind-ignore><span>狂人哥</span><time datetime="2026-12-12T08:07:43&#43;08:00">2026-12-12</time><span><span id="page-views">—</span> 次阅读</span></div>
+<div class="chips" data-pagefind-ignore><a href="https://techman.blog/categories/si/">SI&amp;AI资讯</a></div>
+</header>
+<div class="prose"><p>客服助手读完十万 token 的售后手册，回答一句“耳机能退吗”，如果这份手册只用一次，为什么要多花十美分？如果两分钟后有人拿同一本手册问保修期，那十美分又值不值得花？Google 在 12 月 11 日更新了 Gemini Developer API 日志。自 <strong>2027 年 1 月 12 日</strong>起，Gemini 4 写入提示缓存的 token 按所在服务档位基础输入价的 1.25 倍计费，命中缓存的部分仍按基础价的 5% 计费。开发者每次请求都可以选择是否写入。<a href="https://aistudio.google.com/docs/changelog#12-11-2026">Google 更新日志</a></p>
+<p>Hacker News 有人把它概括成“Gemini 4 涨价 25%”。同帖一位开发者用自己应用的历史日志重算，得到的预估增幅是 9%。他没有公开完整账单，这个比例不能套到别人的应用上。但两种数字的分母确实不同。前者只看一次新写入的输入价，后者还把大量重复读取算进了自己的使用量。生成答案的输出 token 有独立费率，Google 此次公告没有调高那项价格。<a href="https://news.ycombinator.com/item?id=50860234">Hacker News 开发者原话</a></p>
+<h2 id="heading">一份手册，只问一次还是接着追问？</h2>
+<p>先拿 Gemini 4 Carbon 标准付费档算一笔账。它的基础输入价是每百万 token 4 美元，读取已缓存内容是 0.20 美元。假设请求开头是十万 token 的手册，起初缓存为空，这一整段都符合写入条件。我们只给手册算账，每个顾客的问题和模型生成的回答另计。<a href="https://aistudio.google.com/docs/pricing#gemini-4-carbon">Carbon 官方价表</a></p>
+<p><strong>只问一次。</strong> 关闭新写入，十万 token 按基础价收 0.40 美元。保留默认写入，新规生效后这段输入收 0.50 美元。只有这一次请求时，额外的 0.10 美元买来了一次尚未用上的复用机会。1.25 倍已经是这段写入的总价，账单不会再加一遍 0.40 美元。</p>
+<p><strong>两分钟后追问一次。</strong> 保留第一次写入，并假设第二次对手册完整命中，第二次读取只需 0.02 美元，两次合计 <strong>0.52 美元</strong>。如果两次都关闭新写入，且没有其他请求预先建好缓存，手册每次各收 0.40 美元，共 <strong>0.80 美元</strong>。第二次省下的 0.38 美元足以覆盖首次多付的 0.10 美元。这里的比较基准是新规下始终关闭写入。按旧规则，若第二次同样完整命中，两次只需 0.42 美元。</p>
+<p><img src="https://techman.blog/assets/media/da077270-afca-4811-b7ed-19b8aea19994.png" alt="Gemini 4 Carbon 在两次调用中写入后命中花 0.52 美元，两次关闭新写入花 0.80 美元"></p>
+<p><em>图为科技狂人根据 Google 的标准档美元费率测算，核查于 2026 年 12 月 12 日。只计同一段十万 token 前缀，写入新价于 2027 年 1 月 12 日生效。</em></p>
+<p>如果不确定有多少手册会被问第二次，可以按一批业务来算。假设每份手册都一样长、都从空缓存开始，至多再问一次，追问发生在有效期内且整段命中。默认写入每份先多花 0.10 美元，每有一份被追问，就比始终关闭写入少付 0.38 美元。两者相除，约为 26.3%。在这些假设下，一百份手册中有二十七份被复用一次，默认写入就更便宜。如果第二轮只命中半本，就得按实际命中的 token 重新算。</p>
+<h2 id="heading-1">五分钟内，怎样才算又读了同一本？</h2>
+<p>Gemini 的隐式缓存从请求开头匹配。给客服助手先放固定规则、工具说明和手册，再放每次变化的问题，两轮可以共用很长一段开头。反过来，若把订单号、时间戳写到手册之前，匹配会在第一个变化处中断，即使后面粘贴的是同一本手册，也很难拿到图中的折扣。这些 Gemini 4 模型在 Developer API 上的缓存门槛为 4,096 个输入 token，小段寒暄通常达不到门槛。<a href="https://aistudio.google.com/docs/caching#prompt-prefix-engineering">Google 缓存指南</a> · <a href="https://firebase.google.com/docs/ai-logic/context-caching#supported-models">Firebase 的模型门槛说明</a></p>
+<p>为什么 Google 专门给出五分钟？一位 Carbon 开发者在论坛公开了 11 月 17 日的项目记录。33 次满足“前缀逐字节相同、间隔少于五分钟、相邻两次请求均无图片”的调用里，有 8 次完全未命中。这个数字只代表该项目，但说明旧规则下相同内容也可能按原价重算。新规给已经写入的上下文一个默认至少五分钟的折扣资格窗口。窗口从写入算起，仍须用匹配的前缀请求，五分钟也不是折扣一定消失的时刻。<a href="https://discuss.ai.google.dev/t/gemini-4-carbon-implicit-cache-frequent-full-misses-with-byte-identical-prefixes-gaps-5-min/201474">开发者记录及 Google 回应</a> · <a href="https://aistudio.google.com/docs/caching#gemini-4-caching-pricing-changes">缓存有效期说明</a></p>
+<h2 id="heading-2">一次性摘要怎么关，连续问答怎么看</h2>
+<p>这次调整覆盖 Gemini Developer API 的 Gemini 4 系列。Google 在缓存表列出 Carbon、Neon、Hydrogen 与 Argon，Argon 的旧模型名已安排在 12 月 15 日自动转到 Carbon。Gemini 3 及更早模型沿用原规则，Batch API 作业暂时仍免缓存写入附加费。这项公告针对 API 的输入计费。用 Antigravity 套餐写代码时看到的每周额度，是另一种用量口径。<a href="https://aistudio.google.com/docs/pricing#gemini-4-argon">Google 模型价表及路由安排</a> · <a href="/posts/google-antigravity-5-million-weekly-users-gemini-quota-reset/">本站此前核对的 Antigravity 额度规则</a></p>
+<p>如果应用每天提取几千份互不相关的票据，每份只处理一次，适合在那类请求上关闭新写入。Interactions API 的请求体用 <code>{&quot;cache_control&quot;:{&quot;mode&quot;:&quot;off&quot;}}</code>。这个设置不会随 <code>previous_interaction_id</code> 传给下一轮，每一轮需要关闭时都要传。直接调用 <code>generateContent</code> 的 REST 接口则用 <code>{&quot;cacheControl&quot;:{&quot;mode&quot;:&quot;OFF&quot;}}</code>。两种设置都只关本次新写入，先前已有的缓存仍能被查到。Google 允许开发者提前加上字段，到生效日执行。<a href="https://aistudio.google.com/docs/caching#opt-out-cache-writes">Interactions 设置说明</a> · <a href="https://aistudio.google.com/docs/caching?generate-content=true#opt-out-cache-writes">generateContent 的 REST 写法</a></p>
+<p>对客服助手或编程代理，最值得翻的是最近一批请求的命中记录。用 Interactions API 看 <code>usage.total_cached_tokens</code>，用 <code>generateContent</code> 看 <code>usageMetadata.cachedContentTokenCount</code>。如果十万 token 的手册只命中了开头几千，先检查两次请求最早在哪里分叉，再决定要不要保留写入。业务同时有单次摘要和多轮问答时，可以分别算账。在有回头客的手册上花十美分，与每天给成千份只读一次的材料各花十美分，是两笔很不一样的开销。<a href="https://aistudio.google.com/docs/caching#debugging-cache-hits">Google 的缓存用量核对示例</a></p>
+</div>
+<div class="article-likes" data-pagefind-ignore>
+<button id="page-like" class="like-button" type="button" aria-pressed="false" aria-describedby="page-like-message" disabled>
+<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></svg>
+<span id="page-like-label">点赞</span><span id="page-like-count">—</span>
+</button><p id="page-like-message" role="status"></p>
+</div>
+<div class="article-tags" data-pagefind-ignore><a href="https://techman.blog/tags/gemini/"># Gemini</a><a href="https://techman.blog/tags/ai-agents/"># AI智能体</a><a href="https://techman.blog/tags/ai-coding/"># AI编程</a></div>
+<nav class="pagination" aria-label="相邻文章" data-pagefind-ignore><a href="https://techman.blog/posts/chatgpt-standard-advanced-voice-retirement-read-aloud-live-limits/">← 上一篇</a><a href="https://techman.blog/posts/gemini-transcribe-1-eight-hour-recordings-live-pricing/">下一篇 →</a></nav>
+<section class="comments-section" data-pagefind-ignore><h2>评论</h2><div id="comments"></div></section>
+</article>
+
+<div class="article-rail">
+<aside class="toc"><div>本篇目录</div><nav aria-label="文章目录"><a class="level-2" href="#heading">一份手册，只问一次还是接着追问？</a><a class="level-2" href="#heading-1">五分钟内，怎样才算又读了同一本？</a><a class="level-2" href="#heading-2">一次性摘要怎么关，连续问答怎么看</a></nav></aside>
+</div>
+
+</main>
+</div>
+<button id="back-to-top" class="back-to-top" type="button" aria-label="返回顶部" title="返回顶部" hidden>
+<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14M12 20V8m-5 5 5-5 5 5"/></svg>
+</button>
+</div>
+
+<footer class="site-footer">
+<nav class="friend-links" aria-label="友情链接"><span class="friend-links-label">友情链接</span><a href="https://goflybit.com/#/register?code=a1WT8VR3" target="_blank" rel="noopener noreferrer">Flybit机场</a><a href="https://99ba.net/#/register?code=5Au1et3w" target="_blank" rel="noopener noreferrer">99吧机场</a></nav>
+<span>© Techman 2026</span>
+</footer>
+
+
+
+<dialog id="search-dialog" class="reader-dialog site-search" aria-labelledby="search-title" data-reader-dialog data-pagefind-ignore>
+<header class="reader-dialog-header"><h2 id="search-title">搜索文章</h2><button class="dialog-close" type="button" data-close-dialog aria-label="关闭搜索" title="关闭搜索">×</button></header>
+<div class="reader-dialog-body">
+
+<div id="site-search-ui" data-module="https://techman.blog/pagefind/pagefind-component-ui.js" data-stylesheet="https://techman.blog/pagefind/pagefind-component-ui.css" hidden>
+
+<pagefind-config bundle-path="https://techman.blog/pagefind/" base-url="https://techman.blog/" lang="zh-cn" no-worker></pagefind-config>
+<pagefind-input placeholder="搜索文章标题或正文"></pagefind-input>
+<pagefind-summary></pagefind-summary>
+<pagefind-results></pagefind-results>
+</div>
+<p id="search-status" class="search-status" role="status">正在加载搜索…</p>
+<button id="search-retry" class="button" type="button" hidden>重新加载</button>
+
+</div>
+</dialog>
+
+<script id="blog-comments-config" type="application/json">{"comments":true,"likes":true,"locale":"zh-CN","pageKey":"/p/73d9572d-6f0e-4b30-9d89-fad5624814a8/","pageTitle":"Gemini 4 缓存写入要加价 25%，同一份手册问几次才划算？","server":"https://upfqpobmiewm.sealosgzg.site","site":"xblog-779c4c70-8e76-4b56-8ee3-5b99bbc44ef2","views":true,"viewsBase":0}</script>
+
+</body>
+</html>
