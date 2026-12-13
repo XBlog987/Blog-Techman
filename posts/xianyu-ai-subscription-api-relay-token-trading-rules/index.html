@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="default">
+
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>闲鱼禁售境外大模型代充，国内模型的 API 中转也在列吗？ · 科技狂人</title>
+<meta name="description" content="闲鱼12月11日发布AI商品及服务治理公告。对照公告与用户协议，了解境外大模型代充、境内外API中转和Token交易的限制，以及AI辅助服务、内容标识和已付款订单的处理边界。">
+<meta name="keywords" content="闲鱼AI交易规则,大模型会员代充,API中转,Token额度,AI生成内容标识">
+<meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://techman.blog/posts/xianyu-ai-subscription-api-relay-token-trading-rules/">
+<meta property="og:title" content="闲鱼禁售境外大模型代充，国内模型的 API 中转也在列吗？">
+<meta property="og:description" content="闲鱼12月11日发布AI商品及服务治理公告。对照公告与用户协议，了解境外大模型代充、境内外API中转和Token交易的限制，以及AI辅助服务、内容标识和已付款订单的处理边界。">
+<meta property="og:url" content="https://techman.blog/posts/xianyu-ai-subscription-api-relay-token-trading-rules/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="科技狂人">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://techman.blog/assets/media/a52482fe-a306-4665-a153-332b4be163cd.png"><meta property="og:image:alt" content="科技狂人">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="闲鱼禁售境外大模型代充，国内模型的 API 中转也在列吗？">
+<meta name="twitter:description" content="闲鱼12月11日发布AI商品及服务治理公告。对照公告与用户协议，了解境外大模型代充、境内外API中转和Token交易的限制，以及AI辅助服务、内容标识和已付款订单的处理边界。">
+<meta name="twitter:image" content="https://techman.blog/assets/media/a52482fe-a306-4665-a153-332b4be163cd.png">
+<meta name="author" content="狂人哥"><meta property="article:published_time" content="2026-12-13T08:11:00&#43;08:00"><meta property="article:modified_time" content="2026-12-13T08:11:02&#43;08:00"><meta property="article:tag" content="AI资讯"><meta property="article:tag" content="AI安全"><meta property="article:tag" content="AI订阅">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://techman.blog/posts/xianyu-ai-subscription-api-relay-token-trading-rules/#article","@type":"BlogPosting","author":{"@type":"Person","name":"狂人哥"},"dateModified":"2026-12-13T08:11:02+08:00","datePublished":"2026-12-13T08:11:00+08:00","description":"闲鱼12月11日发布AI商品及服务治理公告。对照公告与用户协议，了解境外大模型代充、境内外API中转和Token交易的限制，以及AI辅助服务、内容标识和已付款订单的处理边界。","headline":"闲鱼禁售境外大模型代充，国内模型的 API 中转也在列吗？","inLanguage":"zh-CN","mainEntityOfPage":{"@id":"https://techman.blog/posts/xianyu-ai-subscription-api-relay-token-trading-rules/","@type":"WebPage"},"url":"https://techman.blog/posts/xianyu-ai-subscription-api-relay-token-trading-rules/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://techman.blog/","name":"科技狂人","position":1},{"@type":"ListItem","item":"https://techman.blog/posts/xianyu-ai-subscription-api-relay-token-trading-rules/","name":"闲鱼禁售境外大模型代充，国内模型的 API 中转也在列吗？","position":2}]}]}</script>
+
+<script>(()=>{let mode='system';try{const saved=localStorage.getItem('reader-theme');if(['system','light','dark'].includes(saved))mode=saved}catch{}const root=document.documentElement;root.dataset.colorMode=mode;root.classList.toggle('dark',mode==='dark'||(mode==='system'&&matchMedia('(prefers-color-scheme: dark)').matches))})();</script>
+<link rel="stylesheet" href="https://techman.blog/assets/theme/style.css">
+<link rel="stylesheet" href="https://techman.blog/assets/theme/advertisements.css">
+<link rel="stylesheet" href="https://techman.blog/assets/theme/search.css"><script defer src="https://techman.blog/assets/theme/search.js"></script>
+
+<link rel="stylesheet" href="https://techman.blog/assets/theme/viewer.css">
+<link rel="stylesheet" href="https://techman.blog/assets/theme/reader.css">
+<link rel="icon" href="https://techman.blog/assets/media/a52482fe-a306-4665-a153-332b4be163cd.png">
+<link rel="stylesheet" href="https://techman.blog/assets/theme/artalk.css"><script defer src="https://techman.blog/assets/theme/artalk.js"></script>
+<script defer src="https://techman.blog/assets/theme/theme.js"></script>
+<script defer src="https://techman.blog/assets/theme/reader.js"></script>
+<script defer src="https://techman.blog/assets/theme/viewer.js"></script>
+<script defer src="https://techman.blog/assets/theme/image-viewer.js"></script>
+
+<script defer src="https://techman.blog/assets/theme/interactions.js"></script>
+
+<meta name="msvalidate.01" content="2E98BBEC61E7FACB09A1D966B3AA1A84" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HWDB9J6RQS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-HWDB9J6RQS');
+</script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "ugvntaboy2");
+</script>
+
+<script defer src="https://techman.blog/assets/xblog/google-analytics.js" data-xblog-google-analytics="G-HWDB9J6RQS" data-site-hosts="techman.blog,www.techman.blog"></script></head>
+
+<body class="reader-page article-page">
+
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site-header">
+<div class="header-inner">
+<a class="brand" href="https://techman.blog/"><img src="https://techman.blog/assets/media/a52482fe-a306-4665-a153-332b4be163cd.png" alt="" width="38" height="38"><span>科技狂人</span></a>
+<nav id="site-navigation" aria-label="站点导航"><a href="https://techman.blog/">首页</a><a href="https://techman.blog/categories/aps/">机场推荐</a><a href="https://techman.blog/categories/news/">最新动态</a><a href="https://techman.blog/categories/docs/">使用教程</a><a href="https://techman.blog/categories/si/">SI&amp;AI资讯</a><a href="https://techman.blog/categories/qs/">常见问题</a></nav>
+<a class="search-toggle" href="https://techman.blog/search/" data-open-dialog="search-dialog" aria-haspopup="dialog" aria-controls="search-dialog" aria-label="搜索" title="搜索"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a>
+<button id="theme-mode" class="theme-toggle theme-cycle" type="button" aria-label="明暗模式：跟随系统，点击切换为明亮" title="跟随系统 · 点击切换为明亮">
+<svg class="theme-icon-system" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>
+<svg class="theme-icon-moon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 15.5A8.5 8.5 0 0 1 8.5 3.8 8.5 8.5 0 1 0 20.2 15.5Z"/></svg>
+<svg class="theme-icon-sun" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+<span id="theme-mode-status" class="visually-hidden" role="status" aria-live="polite"></span>
+<button id="menu-toggle" class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="打开菜单" title="打开菜单">
+<svg class="menu-icon-open" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+<svg class="menu-icon-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
+</button>
+</div>
+</header>
+
+<div class="page-viewport article-viewport"><div class="page-scroll article-scroll">
+<main id="main" tabindex="-1" class="shell article-shell" data-has-toc="true">
+
+<nav class="breadcrumbs" aria-label="面包屑导航"><ol><li><a href="https://techman.blog/">科技狂人</a></li><li><span aria-current="page">闲鱼禁售境外大模型代充，国内模型的 API 中转也在列吗？</span></li></ol></nav>
+
+
+
+<article data-pagefind-body>
+<header class="article-header">
+<div class="eyebrow" data-pagefind-ignore>文章</div>
+<h1 data-pagefind-meta="title">闲鱼禁售境外大模型代充，国内模型的 API 中转也在列吗？</h1>
+<div class="metadata" data-pagefind-ignore><span>狂人哥</span><time datetime="2026-12-13T08:11:00&#43;08:00">2026-12-13</time><span><span id="page-views">—</span> 次阅读</span></div>
+<div class="chips" data-pagefind-ignore><a href="https://techman.blog/categories/si/">SI&amp;AI资讯</a></div>
+</header>
+<div class="prose"><p>假设你在闲鱼买了一个月的 ChatGPT 会员，卖家发来一个能查余额的网址，你的 ChatGPT 账号却没有升级。卖家说「额度已到账」，这个数字能证明会员已经开通吗？</p>
+<p>12 月 11 日，闲鱼社区发布《关于规范 AI 相关商品及服务的治理公告》。对照 <a href="https://www.ithome.com/1/040/761.htm">IT 之家转录的公告内容</a>和<a href="https://m.jiemian.com/article/15439315.html">界面新闻附上的六项治理范围截图</a>，这笔交易里可能涉及两项不同的禁令。<strong>给境外大模型代充会员在禁售之列。向买家出售大模型中转服务，同样被禁止，哪怕接入的全是境内模型。</strong></p>
+<h2 id="heading">同样写着「充值」，买家拿到什么？</h2>
+<p>先看会员。公告第一项列举了 ChatGPT、Claude、Gemini 和 Sora 等境外产品，涵盖账号买卖、出租、共享以及订阅代购、代充。即使买家从头到尾都用自己的账号，只要卖家承接的是这类会员代充，闲鱼就禁止发布和交易。</p>
+<p>再看接口。API 密钥是软件向模型服务发起请求时用来验证身份的凭据。卖家直接卖密钥，或自己保管密钥、通过中转站向买家开放调用，闲鱼都禁止发布和交易。这一项也写到了代理、镜像和聚合接口。</p>
+<p>第三种商品只卖用量。比如买家用兑换码领到一笔余额，每次调用时按模型处理的 Token 数扣减。Token 是模型处理内容时使用的计量单位。只要卖的是这种调用额度，就算买家没有收到任何密钥，公告第三项仍然适用。判断一笔「积分」交易是否属于这一项，得看积分实际兑换什么。</p>
+<p><img src="https://techman.blog/assets/media/b56adc35-4c63-4f47-9169-64862e1001a3.png" alt="闲鱼 AI 交易范围对照，境外模型会员代充和代生成被点名，境内外模型的 API 中转及 Token 额度均禁售"></p>
+<p><em>图由科技狂人依据<a href="https://img.jiemian.com/101/original/20261211/6a6d5132ea39cb40dc1729a48df5f79c.png">公告重点治理范围原图</a>整理，选取前三项中的常见交易。核查于北京时间 2026 年 12 月 13 日 08:10。</em></p>
+<p>回到开头的订单。<a href="https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform">OpenAI 的账单说明</a>写明，ChatGPT 订阅和 API 平台分别结算，API 额度归相应的 API 组织。即便卖家展示的是真实的 API 余额，也不能用它证明你的个人会员已续期。本站此前介绍的 <a href="/posts/gpt-6-3-astra-chatgpt-codex-usage-persistent-mode-api-pricing/">GPT-6.3 Astra 订阅用量与 API 价格</a>也分开列出了这两种计费方式。</p>
+<h2 id="heading-1">只交一份文件，算不算代生成？</h2>
+<p>假设两名卖家最后都交付一份演示文稿。一名卖家按次收费，承诺把买家的要求交给指定的境外大模型生成幻灯片。另一名卖家接的是现有文稿的人工排版，工作中用 AI 辅助检查错字。两笔订单的文件格式一样，买家付钱要做的事却不同。</p>
+<p>第一种情形容易被漏掉。闲鱼把面向境外大模型的代问答、代生成内容与代注册、代下载、代部署一并列入首项。<strong>卖家代操作、买家只收结果，也可能直接落入禁售范围。</strong></p>
+<p>第二种情形中，公告没有把普通工作里用过 AI 单列为禁售理由，也没有给所有交付成品的服务放行。<a href="https://terms.alicdn.com/legal-agreement/terms/suit_bu1_other/suit_bu1_other201708081618_51146.html">《闲鱼社区用户服务协议》</a>第 4.2 条还涉及服务类目、必要的认证和信息真实性。如果卖家计划用 AI 校对，最好在接单前就跟买家说清楚。已经答应全程人工处理，就得按承诺交付。把模型生成的样稿当作以往手工作品展示，也会误导买家。</p>
+<p>卖家和买家私下约定了可以使用 AI，公开把生成的样图发到商品页时，还要标识吗？<a href="https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm">《人工智能生成合成内容标识办法》第十条</a>要求用户通过网络信息内容传播服务发布生成合成内容时，主动声明并使用服务方提供的标识功能。对闲鱼自身 AI 服务生成的内容，用户协议第 4.6.5 条也规定，除另有特别约定外，使用时应依法保留标识。</p>
+<p>闲鱼这次也专门禁止交易用于去除、篡改或隐藏这类标识的工具、教程及服务。应当保留的标识既可能是画面上看得见的提示，也可能藏在文件数据中。公告另外两项涉及模型越狱、破解，以及深度伪造、骚扰、论文代写和模型投毒等滥用行为。标明使用了 AI，也不能让这些服务获得上架资格。</p>
+<h2 id="heading-2">厂商允许共享，能拿到闲鱼卖吗？</h2>
+<p><a href="https://support.google.com/googleone/answer/9004015?hl=en">Google One 的家庭共享说明</a>允许符合条件的成员用各自的 Google 账号共享部分 Gemini 权益。可分享哪些权益，由产品的家庭方案决定。这份说明没有授权把家庭名额拿到闲鱼出售。<a href="https://openai.com/policies/terms-of-use/">OpenAI</a> 和 <a href="https://www.anthropic.com/legal/consumer-terms">Anthropic</a> 的个人用户条款也都限制把个人账号交给他人使用。</p>
+<p>开发者也要区分两件事。<a href="https://openai.com/policies/services-agreement/">OpenAI 商业服务协议</a>允许客户把 API 集成到自己的应用里供用户使用，同时明确禁止与第三方买卖或转让密钥。<a href="https://www.anthropic.com/legal/commercial-terms">Anthropic 商业条款</a>也区分了用模型支持自家产品与转售服务，后者需要明确批准。厂商规定的是怎样使用它的产品，闲鱼公告规定的是能在闲鱼发布和交易什么。</p>
+<h2 id="heading-3">商品被删，已付的钱怎么办？</h2>
+<p>据<a href="https://news.dayoo.com/finance/202612/12/171077_55033103.htm">广州日报记者邓莉的报道</a>，卖家需要自查已经发布的商品，及时删除违规内容。平台核实后会删除违规商品或信息，是否限制发布、冻结账号取决于情节。用户可以从商品详情页举报，对处理有异议则可按指引申诉。</p>
+<p><strong>公告没有承诺商品下架后自动退款。</strong></p>
+<p>遇到开头那种交付不符的情况，买家可保留商品页的套餐承诺、站内沟通记录，以及自己账号显示的订阅状态。按<a href="https://terms.alicdn.com/legal-agreement/terms/suit_bu1_other/suit_bu1_other201708081618_51146.html">闲鱼用户协议第 4.4 条</a>，双方可以协商，也可以申请社区调处。对这笔订单，最有用的证据是卖家承诺给哪个账号开通什么服务，以及那个账号实际收到了什么。</p>
+</div>
+<div class="article-likes" data-pagefind-ignore>
+<button id="page-like" class="like-button" type="button" aria-pressed="false" aria-describedby="page-like-message" disabled>
+<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></svg>
+<span id="page-like-label">点赞</span><span id="page-like-count">—</span>
+</button><p id="page-like-message" role="status"></p>
+</div>
+<div class="article-tags" data-pagefind-ignore><a href="https://techman.blog/tags/ai-news/"># AI资讯</a><a href="https://techman.blog/tags/ai-security/"># AI安全</a><a href="https://techman.blog/tags/ai-subscriptions/"># AI订阅</a></div>
+<nav class="pagination" aria-label="相邻文章" data-pagefind-ignore><a href="https://techman.blog/posts/deepseek-harness-030-rc1-qq-feishu-group-chat-docs-2026/">← 上一篇</a><a href="https://techman.blog/posts/gpt-6-3-astra-chatgpt-codex-usage-persistent-mode-api-pricing/">下一篇 →</a></nav>
+<section class="comments-section" data-pagefind-ignore><h2>评论</h2><div id="comments"></div></section>
+</article>
+
+<div class="article-rail">
+<aside class="toc"><div>本篇目录</div><nav aria-label="文章目录"><a class="level-2" href="#heading">同样写着「充值」，买家拿到什么？</a><a class="level-2" href="#heading-1">只交一份文件，算不算代生成？</a><a class="level-2" href="#heading-2">厂商允许共享，能拿到闲鱼卖吗？</a><a class="level-2" href="#heading-3">商品被删，已付的钱怎么办？</a></nav></aside>
+</div>
+
+</main>
+</div>
+<button id="back-to-top" class="back-to-top" type="button" aria-label="返回顶部" title="返回顶部" hidden>
+<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14M12 20V8m-5 5 5-5 5 5"/></svg>
+</button>
+</div>
+
+<footer class="site-footer">
+<nav class="friend-links" aria-label="友情链接"><span class="friend-links-label">友情链接</span><a href="https://goflybit.com/#/register?code=a1WT8VR3" target="_blank" rel="noopener noreferrer">Flybit机场</a><a href="https://99ba.net/#/register?code=5Au1et3w" target="_blank" rel="noopener noreferrer">99吧机场</a></nav>
+<span>© Techman 2026</span>
+</footer>
+
+
+
+<dialog id="search-dialog" class="reader-dialog site-search" aria-labelledby="search-title" data-reader-dialog data-pagefind-ignore>
+<header class="reader-dialog-header"><h2 id="search-title">搜索文章</h2><button class="dialog-close" type="button" data-close-dialog aria-label="关闭搜索" title="关闭搜索">×</button></header>
+<div class="reader-dialog-body">
+
+<div id="site-search-ui" data-module="https://techman.blog/pagefind/pagefind-component-ui.js" data-stylesheet="https://techman.blog/pagefind/pagefind-component-ui.css" hidden>
+
+<pagefind-config bundle-path="https://techman.blog/pagefind/" base-url="https://techman.blog/" lang="zh-cn" no-worker></pagefind-config>
+<pagefind-input placeholder="搜索文章标题或正文"></pagefind-input>
+<pagefind-summary></pagefind-summary>
+<pagefind-results></pagefind-results>
+</div>
+<p id="search-status" class="search-status" role="status">正在加载搜索…</p>
+<button id="search-retry" class="button" type="button" hidden>重新加载</button>
+
+</div>
+</dialog>
+
+<script id="blog-comments-config" type="application/json">{"comments":true,"likes":true,"locale":"zh-CN","pageKey":"/p/8aa681e3-6ac0-489c-86ee-03bebdb57570/","pageTitle":"闲鱼禁售境外大模型代充，国内模型的 API 中转也在列吗？","server":"https://upfqpobmiewm.sealosgzg.site","site":"xblog-779c4c70-8e76-4b56-8ee3-5b99bbc44ef2","views":true,"viewsBase":0}</script>
+
+</body>
+</html>
