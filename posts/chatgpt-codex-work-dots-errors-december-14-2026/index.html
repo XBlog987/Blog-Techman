@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="default">
+
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenAI 通报 ChatGPT 和 Codex 错误率升高，六项功能受影响 · 科技狂人</title>
+<meta name="description" content="12 月 14 日 ChatGPT 和 Codex 故障影响哪些功能？根据 OpenAI 官方时间线，梳理 Work、Dots、Codex 网页、API、命令行和 VS Code 扩展的状态，以及任务未完成与共享额度之间的关系。">
+<meta name="keywords" content="ChatGPT故障,Codex错误率,OpenAI服务状态,ChatGPT Work,Dots,共享额度">
+<meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://techman.blog/posts/chatgpt-codex-work-dots-errors-december-14-2026/">
+<meta property="og:title" content="OpenAI 通报 ChatGPT 和 Codex 错误率升高，六项功能受影响">
+<meta property="og:description" content="12 月 14 日 ChatGPT 和 Codex 故障影响哪些功能？根据 OpenAI 官方时间线，梳理 Work、Dots、Codex 网页、API、命令行和 VS Code 扩展的状态，以及任务未完成与共享额度之间的关系。">
+<meta property="og:url" content="https://techman.blog/posts/chatgpt-codex-work-dots-errors-december-14-2026/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="科技狂人">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://techman.blog/assets/media/a52482fe-a306-4665-a153-332b4be163cd.png"><meta property="og:image:alt" content="科技狂人">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="OpenAI 通报 ChatGPT 和 Codex 错误率升高，六项功能受影响">
+<meta name="twitter:description" content="12 月 14 日 ChatGPT 和 Codex 故障影响哪些功能？根据 OpenAI 官方时间线，梳理 Work、Dots、Codex 网页、API、命令行和 VS Code 扩展的状态，以及任务未完成与共享额度之间的关系。">
+<meta name="twitter:image" content="https://techman.blog/assets/media/a52482fe-a306-4665-a153-332b4be163cd.png">
+<meta name="author" content="狂人哥"><meta property="article:published_time" content="2026-12-14T08:14:17&#43;08:00"><meta property="article:modified_time" content="2026-12-14T08:14:18&#43;08:00"><meta property="article:tag" content="OpenAI"><meta property="article:tag" content="ChatGPT"><meta property="article:tag" content="Codex">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://techman.blog/posts/chatgpt-codex-work-dots-errors-december-14-2026/#article","@type":"BlogPosting","author":{"@type":"Person","name":"狂人哥"},"dateModified":"2026-12-14T08:14:18+08:00","datePublished":"2026-12-14T08:14:17+08:00","description":"12 月 14 日 ChatGPT 和 Codex 故障影响哪些功能？根据 OpenAI 官方时间线，梳理 Work、Dots、Codex 网页、API、命令行和 VS Code 扩展的状态，以及任务未完成与共享额度之间的关系。","headline":"OpenAI 通报 ChatGPT 和 Codex 错误率升高，六项功能受影响","inLanguage":"zh-CN","mainEntityOfPage":{"@id":"https://techman.blog/posts/chatgpt-codex-work-dots-errors-december-14-2026/","@type":"WebPage"},"url":"https://techman.blog/posts/chatgpt-codex-work-dots-errors-december-14-2026/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://techman.blog/","name":"科技狂人","position":1},{"@type":"ListItem","item":"https://techman.blog/posts/chatgpt-codex-work-dots-errors-december-14-2026/","name":"OpenAI 通报 ChatGPT 和 Codex 错误率升高，六项功能受影响","position":2}]}]}</script>
+
+<script>(()=>{let mode='system';try{const saved=localStorage.getItem('reader-theme');if(['system','light','dark'].includes(saved))mode=saved}catch{}const root=document.documentElement;root.dataset.colorMode=mode;root.classList.toggle('dark',mode==='dark'||(mode==='system'&&matchMedia('(prefers-color-scheme: dark)').matches))})();</script>
+<link rel="stylesheet" href="https://techman.blog/assets/theme/style.css">
+<link rel="stylesheet" href="https://techman.blog/assets/theme/advertisements.css">
+<link rel="stylesheet" href="https://techman.blog/assets/theme/search.css"><script defer src="https://techman.blog/assets/theme/search.js"></script>
+
+<link rel="stylesheet" href="https://techman.blog/assets/theme/viewer.css">
+<link rel="stylesheet" href="https://techman.blog/assets/theme/reader.css">
+<link rel="icon" href="https://techman.blog/assets/media/a52482fe-a306-4665-a153-332b4be163cd.png">
+<link rel="stylesheet" href="https://techman.blog/assets/theme/artalk.css"><script defer src="https://techman.blog/assets/theme/artalk.js"></script>
+<script defer src="https://techman.blog/assets/theme/theme.js"></script>
+<script defer src="https://techman.blog/assets/theme/reader.js"></script>
+<script defer src="https://techman.blog/assets/theme/viewer.js"></script>
+<script defer src="https://techman.blog/assets/theme/image-viewer.js"></script>
+
+<script defer src="https://techman.blog/assets/theme/interactions.js"></script>
+
+<meta name="msvalidate.01" content="2E98BBEC61E7FACB09A1D966B3AA1A84" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HWDB9J6RQS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-HWDB9J6RQS');
+</script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "ugvntaboy2");
+</script>
+
+<script defer src="https://techman.blog/assets/xblog/google-analytics.js" data-xblog-google-analytics="G-HWDB9J6RQS" data-site-hosts="techman.blog,www.techman.blog"></script></head>
+
+<body class="reader-page article-page">
+
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site-header">
+<div class="header-inner">
+<a class="brand" href="https://techman.blog/"><img src="https://techman.blog/assets/media/a52482fe-a306-4665-a153-332b4be163cd.png" alt="" width="38" height="38"><span>科技狂人</span></a>
+<nav id="site-navigation" aria-label="站点导航"><a href="https://techman.blog/">首页</a><a href="https://techman.blog/categories/aps/">机场推荐</a><a href="https://techman.blog/categories/news/">最新动态</a><a href="https://techman.blog/categories/docs/">使用教程</a><a href="https://techman.blog/categories/si/">SI&amp;AI资讯</a><a href="https://techman.blog/categories/qs/">常见问题</a></nav>
+<a class="search-toggle" href="https://techman.blog/search/" data-open-dialog="search-dialog" aria-haspopup="dialog" aria-controls="search-dialog" aria-label="搜索" title="搜索"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a>
+<button id="theme-mode" class="theme-toggle theme-cycle" type="button" aria-label="明暗模式：跟随系统，点击切换为明亮" title="跟随系统 · 点击切换为明亮">
+<svg class="theme-icon-system" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>
+<svg class="theme-icon-moon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 15.5A8.5 8.5 0 0 1 8.5 3.8 8.5 8.5 0 1 0 20.2 15.5Z"/></svg>
+<svg class="theme-icon-sun" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+<span id="theme-mode-status" class="visually-hidden" role="status" aria-live="polite"></span>
+<button id="menu-toggle" class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="打开菜单" title="打开菜单">
+<svg class="menu-icon-open" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+<svg class="menu-icon-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
+</button>
+</div>
+</header>
+
+<div class="page-viewport article-viewport"><div class="page-scroll article-scroll">
+<main id="main" tabindex="-1" class="shell article-shell" data-has-toc="true">
+
+<nav class="breadcrumbs" aria-label="面包屑导航"><ol><li><a href="https://techman.blog/">科技狂人</a></li><li><span aria-current="page">OpenAI 通报 ChatGPT 和 Codex 错误率升高，六项功能受影响</span></li></ol></nav>
+
+
+
+<article data-pagefind-body>
+<header class="article-header">
+<div class="eyebrow" data-pagefind-ignore>文章</div>
+<h1 data-pagefind-meta="title">OpenAI 通报 ChatGPT 和 Codex 错误率升高，六项功能受影响</h1>
+<div class="metadata" data-pagefind-ignore><span>狂人哥</span><time datetime="2026-12-14T08:14:17&#43;08:00">2026-12-14</time><span><span id="page-views">—</span> 次阅读</span></div>
+<div class="chips" data-pagefind-ignore><a href="https://techman.blog/categories/si/">SI&amp;AI资讯</a></div>
+</header>
+<div class="prose"><p>北京时间 12 月 14 日清晨，OpenAI <a href="https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R">通报 ChatGPT 和 Codex 的多项功能错误率升高</a>。这次列出的六项服务中，有两项在 ChatGPT 里，另四项是开发者使用 Codex 的不同入口。即使你能在 ChatGPT 里正常提问，也可能碰上这次故障。</p>
+<p><strong>05:43，OpenAI 确认用户遇到的错误增多。05:56，团队已经采取缓解措施，开始观察服务能否稳定恢复。截至北京时间 08:14，官方仍把这起事件标为「监测中」。</strong></p>
+<p>这十三分钟是两次通报的间隔。最早一批请求在什么时候出错、出错的请求占多少，OpenAI 还没有公布。本文时间均根据<a href="https://status.openai.com/api/v2/incidents.json">官方事件记录</a>换算为北京时间。</p>
+<p>比官方首报更早几分钟，<a href="https://statusgator.com/services/openai">StatusGator 的用户反馈区</a>在 05:36 和 05:40 各记录了一条服务器没有响应的反馈。两条留言都没有具体到某项功能，无法确认与本次事件有关。即使把它们放到同一张时间表上，能确定的也只有报告的先后。</p>
+<h2 id="heading">同一个账号，聊天能用，工作任务却可能报错</h2>
+<p>展开 OpenAI 状态页上 ChatGPT 这一行，可以看到两个名字，<strong>ChatGPT Work 和 Dots</strong>。日常对话没有单独出现在这次清单里。</p>
+<p><img src="https://techman.blog/assets/media/7de2461b-862f-4d13-a2f5-22526945ee0e.png" alt="OpenAI 状态页展开的六个受影响组件，包含 ChatGPT Work、Dots 和四个 Codex 入口"></p>
+<p><em>图为 <a href="https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R">OpenAI 本次事件页</a>的局部截图，科技狂人于北京时间 2026 年 12 月 14 日 08:10 截取。图中 Now 指截图当时，黄色横条表示服务状态，长度不代表请求失败的比例。</em></p>
+<p>区别在哪儿？假设你正在准备周一的销售例会。让 ChatGPT 给一段文字换个标题，是一次短对话。交给 Work 的可能是三张不同地区的销售表，要求它找出异常订单、核对数字，再整理成一份带图表的报告。<a href="https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex">OpenAI 对 Chat 和 Work 的说明</a>把这类需要分几步完成、最后交付文件的工作归到 Work。</p>
+<p><a href="https://help.openai.com/en/articles/20001530-getting-started-with-your-dot">Dots</a> 又往前走了一步。你可以提前把目标和背景交给一个助手，允许它访问相关应用。两次对话之间，它还能继续跟进。于是，到了开会前，你可能只关心昨晚交代的报告有没有写完。此时在聊天框里发一句话，哪怕立刻收到回复，也验证不了那份报告的进度。</p>
+<p>开发者这边，OpenAI 同时列出 Codex 网页版、Codex API、命令行工具和 VS Code 扩展。<a href="https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan">Codex 的几种客户端</a>打开项目的方式不同，用户既可以在编辑器里提问，也可以在终端里把任务交给模型。<strong>从编辑器切到终端，仍然会用到这次清单里的服务。</strong> 其中列出的 API 具体指 Codex API，不能由此推断所有使用 OpenAI 接口的应用都出了问题。</p>
+<h2 id="heading-1">过去几天的通报，为什么看起来像同一次故障？</h2>
+<p>在 <a href="https://status.openai.com/history">OpenAI 的历史记录</a>里，几天内接连出现了题目很相似的通知。把每次的更新展开，能找到三个有用的区别。</p>
+<p><a href="https://status.openai.com/incidents/01M9FMQASSJSZ0Q3SJ4NW2ZMPN">12 月 10 日傍晚</a>，OpenAI 具体提到了网页上加载对话、项目、文件下载等操作，还包括 Work 和 Codex 网页版。那次事件到 18:39 已经结束。今天的清单则明确包含命令行和 VS Code 扩展。</p>
+<p><a href="https://status.openai.com/incidents/01M9HNXJMJS7GX6CTBV93TCCWH">12 月 11 日中午</a>，OpenAI 在 12:31 表示，部分用户新建或继续 Codex 对话时遇到错误。12:59 采取缓解措施后，团队在 13:34、14:08 又发了两次进展，提到还在检查 Codex、Work 和 Dots 的稳定性，直到 14:27 才宣布恢复。那次从缓解到确认恢复又过了近一个半小时，期间用户的体验可能已经改善。</p>
+<p><a href="https://status.openai.com/incidents/01M9JGQ2Q4W0YCBJ9Y7MK83G1A">当晚 20:19 的另一次通报</a>列出了 Business、Education、Team 等套餐，后续还说明影响主要集中在欧洲。21:01，官方确认那次事件结束。今天清晨的通知没有给出相同的地区或套餐限制。几起事件涉及的功能有重合，官方也没有把它们归到同一个原因。</p>
+<h2 id="heading-2">任务没有完成，用量为什么还会减少？</h2>
+<p>本月有两件事容易和故障混在一起。其一是 <a href="/posts/chatgpt-codex-shared-token-allowance-december-2026/">ChatGPT 与 Codex 开始共享部分套餐额度</a>，其二是 <a href="/posts/gpt-6-3-astra-chatgpt-codex-usage-persistent-mode-api-pricing/">GPT-6.3 Astra 分批开放</a>。今早的通报没有指向某个模型，也没有宣布减少用户额度。</p>
+<p>按<a href="https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits">用量规则</a>，Plus、Pro 和 Business 用户陆续采用共享额度。Instant 聊天不消耗这份额度。因此在已经切到新规则的账号上，即便工作额度用完，普通的快速对话仍可能继续。区分这两种情况，账号里「设置」下的「用量」页比一次试聊更有用，那里能看到剩余额度和重置时间。</p>
+<p>反过来，如果用量页显示还有额度，工作任务却连续出错，单买积分也解决不了平台一侧的故障。<a href="https://help.openai.com/en/articles/12642688-using-credits-for-flexible-usage-in-chatgpt-personal-plans">OpenAI 对额外积分的说明</a>提到，套餐内用量耗尽后，继续让 Work 或 Codex 工作可能自动消耗账户上已有的积分。</p>
+<p>还有一种让人费解的情形。比如 Work 已经读完表格、比对过订单，却没能交出最后的报告。根据<a href="https://help.openai.com/en/articles/20001730-support-for-chatgpt-work-and-codex-usage-on-personal-plans">个人套餐支持说明</a>，前面已经处理的内容仍可能占用一部分额度或积分。单凭没有拿到文件，无法断定系统计费出错。OpenAI 会另行调查用量计算和积分扣减中的错误。</p>
+<p>所以，对昨晚已经交出去的工作，最值得先核对的是原任务里留下的进度和文件。能看到草稿，可能只需补齐最后几步。直接重发整个任务，前面读表和比对的工作也可能再做一次。至于本次事件是否涉及异常扣费或统一补偿，OpenAI 尚未在事件页作出说明。</p>
+</div>
+<div class="article-likes" data-pagefind-ignore>
+<button id="page-like" class="like-button" type="button" aria-pressed="false" aria-describedby="page-like-message" disabled>
+<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></svg>
+<span id="page-like-label">点赞</span><span id="page-like-count">—</span>
+</button><p id="page-like-message" role="status"></p>
+</div>
+<div class="article-tags" data-pagefind-ignore><a href="https://techman.blog/tags/openai/"># OpenAI</a><a href="https://techman.blog/tags/chatgpt/"># ChatGPT</a><a href="https://techman.blog/tags/codex/"># Codex</a></div>
+<nav class="pagination" aria-label="相邻文章" data-pagefind-ignore><a href="https://techman.blog/posts/problems/">← 上一篇</a><a href="https://techman.blog/posts/minimax-m-plan-deepseek-flash-m4-cost-weekly-quota/">下一篇 →</a></nav>
+<section class="comments-section" data-pagefind-ignore><h2>评论</h2><div id="comments"></div></section>
+</article>
+
+<div class="article-rail">
+<aside class="toc"><div>本篇目录</div><nav aria-label="文章目录"><a class="level-2" href="#heading">同一个账号，聊天能用，工作任务却可能报错</a><a class="level-2" href="#heading-1">过去几天的通报，为什么看起来像同一次故障？</a><a class="level-2" href="#heading-2">任务没有完成，用量为什么还会减少？</a></nav></aside>
+</div>
+
+</main>
+</div>
+<button id="back-to-top" class="back-to-top" type="button" aria-label="返回顶部" title="返回顶部" hidden>
+<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14M12 20V8m-5 5 5-5 5 5"/></svg>
+</button>
+</div>
+
+<footer class="site-footer">
+<nav class="friend-links" aria-label="友情链接"><span class="friend-links-label">友情链接</span><a href="https://goflybit.com/#/register?code=a1WT8VR3" target="_blank" rel="noopener noreferrer">Flybit机场</a><a href="https://99ba.net/#/register?code=5Au1et3w" target="_blank" rel="noopener noreferrer">99吧机场</a></nav>
+<span>© Techman 2026</span>
+</footer>
+
+
+
+<dialog id="search-dialog" class="reader-dialog site-search" aria-labelledby="search-title" data-reader-dialog data-pagefind-ignore>
+<header class="reader-dialog-header"><h2 id="search-title">搜索文章</h2><button class="dialog-close" type="button" data-close-dialog aria-label="关闭搜索" title="关闭搜索">×</button></header>
+<div class="reader-dialog-body">
+
+<div id="site-search-ui" data-module="https://techman.blog/pagefind/pagefind-component-ui.js" data-stylesheet="https://techman.blog/pagefind/pagefind-component-ui.css" hidden>
+
+<pagefind-config bundle-path="https://techman.blog/pagefind/" base-url="https://techman.blog/" lang="zh-cn" no-worker></pagefind-config>
+<pagefind-input placeholder="搜索文章标题或正文"></pagefind-input>
+<pagefind-summary></pagefind-summary>
+<pagefind-results></pagefind-results>
+</div>
+<p id="search-status" class="search-status" role="status">正在加载搜索…</p>
+<button id="search-retry" class="button" type="button" hidden>重新加载</button>
+
+</div>
+</dialog>
+
+<script id="blog-comments-config" type="application/json">{"comments":true,"likes":true,"locale":"zh-CN","pageKey":"/p/409570a6-603e-4ac9-bc36-40275fbd8197/","pageTitle":"OpenAI 通报 ChatGPT 和 Codex 错误率升高，六项功能受影响","server":"https://upfqpobmiewm.sealosgzg.site","site":"xblog-779c4c70-8e76-4b56-8ee3-5b99bbc44ef2","views":true,"viewsBase":0}</script>
+
+</body>
+</html>
