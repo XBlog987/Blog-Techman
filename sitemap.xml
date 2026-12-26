@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://techman.blog/</loc>
-    <lastmod>2026-12-25T00:10:25Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/categories/aps/</loc>
@@ -22,83 +22,83 @@
   </url>
   <url>
     <loc>https://techman.blog/categories/si/</loc>
-    <lastmod>2026-12-25T00:10:25Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/categories/si/page/10/</loc>
-    <lastmod>2026-12-25T00:10:25Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/categories/si/page/2/</loc>
-    <lastmod>2026-12-25T00:10:25Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/categories/si/page/3/</loc>
-    <lastmod>2026-12-25T00:10:25Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/categories/si/page/4/</loc>
-    <lastmod>2026-12-25T00:10:25Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/categories/si/page/5/</loc>
-    <lastmod>2026-12-25T00:10:25Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/categories/si/page/6/</loc>
-    <lastmod>2026-12-25T00:10:25Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/categories/si/page/7/</loc>
-    <lastmod>2026-12-25T00:10:25Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/categories/si/page/8/</loc>
-    <lastmod>2026-12-25T00:10:25Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/categories/si/page/9/</loc>
-    <lastmod>2026-12-25T00:10:25Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/page/10/</loc>
-    <lastmod>2026-12-25T00:10:25Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/page/11/</loc>
-    <lastmod>2026-12-25T00:09:56Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/page/2/</loc>
-    <lastmod>2026-12-25T00:10:25Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/page/3/</loc>
-    <lastmod>2026-12-25T00:10:25Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/page/4/</loc>
-    <lastmod>2026-12-25T00:10:25Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/page/5/</loc>
-    <lastmod>2026-12-25T00:10:25Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/page/6/</loc>
-    <lastmod>2026-12-25T00:10:25Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/page/7/</loc>
-    <lastmod>2026-12-25T00:10:25Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/page/8/</loc>
-    <lastmod>2026-12-25T00:10:25Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/page/9/</loc>
-    <lastmod>2026-12-25T00:10:25Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/posts/1761586687730/</loc>
@@ -279,6 +279,10 @@
   <url>
     <loc>https://techman.blog/posts/claude-opus-5-5-cost-guide/</loc>
     <lastmod>2026-10-09T00:15:01Z</lastmod>
+  </url>
+  <url>
+    <loc>https://techman.blog/posts/claude-opus-data-omissions-self-imposed-rules/</loc>
+    <lastmod>2026-12-26T00:16:26Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/posts/claude-opus-sonnet-5-6-holiday-usage-reset-2026/</loc>
@@ -637,8 +641,12 @@
     <lastmod>2026-12-22T00:08:43Z</lastmod>
   </url>
   <url>
+    <loc>https://techman.blog/posts/people-cn-ai-search-kindergarten-fees-source-check/</loc>
+    <lastmod>2026-12-26T00:16:23Z</lastmod>
+  </url>
+  <url>
     <loc>https://techman.blog/posts/problems/</loc>
-    <lastmod>2026-12-25T00:10:25Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/posts/qwen-3-8-omni-agent-news/</loc>
@@ -686,7 +694,11 @@
   </url>
   <url>
     <loc>https://techman.blog/posts/tencent-hy4-1-flash-workbuddy-computer-use-2026/</loc>
-    <lastmod>2026-12-25T00:09:56Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
+  </url>
+  <url>
+    <loc>https://techman.blog/posts/tencent-qclaw-shutdown-workbuddy-migration-backup-deadline-2026/</loc>
+    <lastmod>2026-12-26T00:16:24Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/posts/tongbao/</loc>
@@ -734,19 +746,19 @@
   </url>
   <url>
     <loc>https://techman.blog/tags/ai-agents/</loc>
-    <lastmod>2026-12-25T00:10:25Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/tags/ai-agents/page/2/</loc>
-    <lastmod>2026-12-25T00:10:25Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/tags/ai-agents/page/3/</loc>
-    <lastmod>2026-12-25T00:10:25Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/tags/ai-agents/page/4/</loc>
-    <lastmod>2026-12-25T00:10:25Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/tags/ai-business/</loc>
@@ -762,7 +774,7 @@
   </url>
   <url>
     <loc>https://techman.blog/tags/ai-education/</loc>
-    <lastmod>2026-12-07T00:10:04Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/tags/ai-for-science/</loc>
@@ -778,7 +790,7 @@
   </url>
   <url>
     <loc>https://techman.blog/tags/ai-memory/</loc>
-    <lastmod>2026-12-08T00:02:39Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/tags/ai-music/</loc>
@@ -786,39 +798,39 @@
   </url>
   <url>
     <loc>https://techman.blog/tags/ai-news/</loc>
-    <lastmod>2026-12-24T00:10:04Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/tags/ai-news/page/2/</loc>
-    <lastmod>2026-12-24T00:10:04Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/tags/ai-news/page/3/</loc>
-    <lastmod>2026-12-24T00:10:04Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/tags/ai-office/</loc>
-    <lastmod>2026-12-25T00:10:25Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/tags/ai-search/</loc>
-    <lastmod>2026-12-18T00:07:54Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/tags/ai-security/</loc>
-    <lastmod>2026-12-25T00:10:25Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/tags/ai-security/page/2/</loc>
-    <lastmod>2026-12-25T00:10:25Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/tags/ai-subscriptions/</loc>
-    <lastmod>2026-12-24T00:10:04Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/tags/ai-subscriptions/page/2/</loc>
-    <lastmod>2026-12-24T00:10:04Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/tags/ai-talent/</loc>
@@ -830,7 +842,11 @@
   </url>
   <url>
     <loc>https://techman.blog/tags/anthropic/</loc>
-    <lastmod>2026-12-22T00:09:20Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
+  </url>
+  <url>
+    <loc>https://techman.blog/tags/anthropic/page/2/</loc>
+    <lastmod>2026-12-26T00:16:26Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/tags/apple-intelligence/</loc>
@@ -858,11 +874,11 @@
   </url>
   <url>
     <loc>https://techman.blog/tags/claude/</loc>
-    <lastmod>2026-12-22T00:09:20Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/tags/claude/page/2/</loc>
-    <lastmod>2026-12-22T00:09:20Z</lastmod>
+    <lastmod>2026-12-26T00:16:58Z</lastmod>
   </url>
   <url>
     <loc>https://techman.blog/tags/cloudflare/</loc>
