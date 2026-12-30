@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="default">
+
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeepSeek 一天三次性能下降，Pro 和 Flash 能互相救急吗？ · 科技狂人</title>
+<meta name="description" content="DeepSeek 12 月 29 日三次网页与 API 性能下降均已恢复。对照官方七次更新，还原 V4 Pro、V4.1 Flash 和对话服务的恢复顺序，解释切换模型、改用旧版名称和更换密钥各有什么限制。">
+<meta name="keywords" content="DeepSeek,DeepSeek API 性能下降,DeepSeek V4 Pro,DeepSeek V4.1 Flash,DeepSeek 服务状态,API 并发限制">
+<meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://techman.blog/posts/deepseek-pro-flash-api-degradation-december-29-2026/">
+<meta property="og:title" content="DeepSeek 一天三次性能下降，Pro 和 Flash 能互相救急吗？">
+<meta property="og:description" content="DeepSeek 12 月 29 日三次网页与 API 性能下降均已恢复。对照官方七次更新，还原 V4 Pro、V4.1 Flash 和对话服务的恢复顺序，解释切换模型、改用旧版名称和更换密钥各有什么限制。">
+<meta property="og:url" content="https://techman.blog/posts/deepseek-pro-flash-api-degradation-december-29-2026/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="科技狂人">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://techman.blog/assets/media/a52482fe-a306-4665-a153-332b4be163cd.png"><meta property="og:image:alt" content="科技狂人">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="DeepSeek 一天三次性能下降，Pro 和 Flash 能互相救急吗？">
+<meta name="twitter:description" content="DeepSeek 12 月 29 日三次网页与 API 性能下降均已恢复。对照官方七次更新，还原 V4 Pro、V4.1 Flash 和对话服务的恢复顺序，解释切换模型、改用旧版名称和更换密钥各有什么限制。">
+<meta name="twitter:image" content="https://techman.blog/assets/media/a52482fe-a306-4665-a153-332b4be163cd.png">
+<meta name="author" content="狂人哥"><meta property="article:published_time" content="2026-12-30T08:15:25&#43;08:00"><meta property="article:modified_time" content="2026-12-30T08:15:28&#43;08:00"><meta property="article:tag" content="AI资讯"><meta property="article:tag" content="DeepSeek">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://techman.blog/posts/deepseek-pro-flash-api-degradation-december-29-2026/#article","@type":"BlogPosting","author":{"@type":"Person","name":"狂人哥"},"dateModified":"2026-12-30T08:15:28+08:00","datePublished":"2026-12-30T08:15:25+08:00","description":"DeepSeek 12 月 29 日三次网页与 API 性能下降均已恢复。对照官方七次更新，还原 V4 Pro、V4.1 Flash 和对话服务的恢复顺序，解释切换模型、改用旧版名称和更换密钥各有什么限制。","headline":"DeepSeek 一天三次性能下降，Pro 和 Flash 能互相救急吗？","inLanguage":"zh-CN","mainEntityOfPage":{"@id":"https://techman.blog/posts/deepseek-pro-flash-api-degradation-december-29-2026/","@type":"WebPage"},"url":"https://techman.blog/posts/deepseek-pro-flash-api-degradation-december-29-2026/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://techman.blog/","name":"科技狂人","position":1},{"@type":"ListItem","item":"https://techman.blog/posts/deepseek-pro-flash-api-degradation-december-29-2026/","name":"DeepSeek 一天三次性能下降，Pro 和 Flash 能互相救急吗？","position":2}]}]}</script>
+
+<script>(()=>{let mode='system';try{const saved=localStorage.getItem('reader-theme');if(['system','light','dark'].includes(saved))mode=saved}catch{}const root=document.documentElement;root.dataset.colorMode=mode;root.classList.toggle('dark',mode==='dark'||(mode==='system'&&matchMedia('(prefers-color-scheme: dark)').matches))})();</script>
+<link rel="stylesheet" href="https://techman.blog/assets/theme/style.css">
+<link rel="stylesheet" href="https://techman.blog/assets/theme/advertisements.css">
+<link rel="stylesheet" href="https://techman.blog/assets/theme/search.css"><script defer src="https://techman.blog/assets/theme/search.js"></script>
+
+<link rel="stylesheet" href="https://techman.blog/assets/theme/viewer.css">
+<link rel="stylesheet" href="https://techman.blog/assets/theme/reader.css">
+<link rel="icon" href="https://techman.blog/assets/media/a52482fe-a306-4665-a153-332b4be163cd.png">
+<link rel="stylesheet" href="https://techman.blog/assets/theme/artalk.css"><script defer src="https://techman.blog/assets/theme/artalk.js"></script>
+<script defer src="https://techman.blog/assets/theme/theme.js"></script>
+<script defer src="https://techman.blog/assets/theme/reader.js"></script>
+<script defer src="https://techman.blog/assets/theme/viewer.js"></script>
+<script defer src="https://techman.blog/assets/theme/image-viewer.js"></script>
+
+<script defer src="https://techman.blog/assets/theme/interactions.js"></script>
+
+<meta name="msvalidate.01" content="2E98BBEC61E7FACB09A1D966B3AA1A84" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HWDB9J6RQS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-HWDB9J6RQS');
+</script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "ugvntaboy2");
+</script>
+
+<script defer src="https://techman.blog/assets/xblog/google-analytics.js" data-xblog-google-analytics="G-HWDB9J6RQS" data-site-hosts="techman.blog,www.techman.blog"></script></head>
+
+<body class="reader-page article-page">
+
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site-header">
+<div class="header-inner">
+<a class="brand" href="https://techman.blog/"><img src="https://techman.blog/assets/media/a52482fe-a306-4665-a153-332b4be163cd.png" alt="" width="38" height="38"><span>科技狂人</span></a>
+<nav id="site-navigation" aria-label="站点导航"><a href="https://techman.blog/">首页</a><a href="https://techman.blog/categories/aps/">机场推荐</a><a href="https://techman.blog/categories/news/">最新动态</a><a href="https://techman.blog/categories/docs/">使用教程</a><a href="https://techman.blog/categories/si/">SI&amp;AI资讯</a><a href="https://techman.blog/categories/qs/">常见问题</a></nav>
+<a class="search-toggle" href="https://techman.blog/search/" data-open-dialog="search-dialog" aria-haspopup="dialog" aria-controls="search-dialog" aria-label="搜索" title="搜索"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a>
+<button id="theme-mode" class="theme-toggle theme-cycle" type="button" aria-label="明暗模式：跟随系统，点击切换为明亮" title="跟随系统 · 点击切换为明亮">
+<svg class="theme-icon-system" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>
+<svg class="theme-icon-moon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 15.5A8.5 8.5 0 0 1 8.5 3.8 8.5 8.5 0 1 0 20.2 15.5Z"/></svg>
+<svg class="theme-icon-sun" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+<span id="theme-mode-status" class="visually-hidden" role="status" aria-live="polite"></span>
+<button id="menu-toggle" class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="打开菜单" title="打开菜单">
+<svg class="menu-icon-open" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+<svg class="menu-icon-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
+</button>
+</div>
+</header>
+
+<div class="page-viewport article-viewport"><div class="page-scroll article-scroll">
+<main id="main" tabindex="-1" class="shell article-shell" data-has-toc="true">
+
+<nav class="breadcrumbs" aria-label="面包屑导航"><ol><li><a href="https://techman.blog/">科技狂人</a></li><li><span aria-current="page">DeepSeek 一天三次性能下降，Pro 和 Flash 能互相救急吗？</span></li></ol></nav>
+
+
+
+<article data-pagefind-body>
+<header class="article-header">
+<div class="eyebrow" data-pagefind-ignore>文章</div>
+<h1 data-pagefind-meta="title">DeepSeek 一天三次性能下降，Pro 和 Flash 能互相救急吗？</h1>
+<div class="metadata" data-pagefind-ignore><span>狂人哥</span><time datetime="2026-12-30T08:15:25&#43;08:00">2026-12-30</time><span><span id="page-views">—</span> 次阅读</span></div>
+<div class="chips" data-pagefind-ignore><a href="https://techman.blog/categories/si/">SI&amp;AI资讯</a></div>
+</header>
+<div class="prose"><p>12 月 29 日 16:43，DeepSeek 在同一条<a href="https://status.deepseek.com/incidents/7449690973320">官方更新</a>里给出了两个方向相反的消息。V4 Pro 的 API 恢复了正常，对话服务却刚被标为性能下降。另一款模型 V4.1 Flash 的 API，还要等到 17:09 才出现在恢复名单里。</p>
+<p>这 26 分钟的时间差，对把 DeepSeek 接进自家应用的开发者尤其有用。平时用 Flash，等不到回答时自动改用 Pro，能不能让手头的任务继续跑？</p>
+<p><strong>只靠 Pro 和 Flash 互换，没法保证避开当天这三次异常。</strong> 每次事件的第一条通报都把两款模型的 API 一起列为性能下降。等到 Pro 先恢复，能不能换过去，还得看交给模型的是一份文字，还是一张图片。</p>
+<h2 id="heading">下午两次恢复后，晚间又有一条新记录</h2>
+<p><a href="https://www.ithome.com/1/049/229.htm">IT之家</a>收到多位读者反馈，下午的报道记录了两次异常，报道时最近一次恢复是在 17:09。DeepSeek 当晚还单独发布了<a href="https://status.deepseek.com/incidents/7450284270117">第三份事件记录</a>，到 20:35 才标记解决。截至 12 月 30 日早间核查，<a href="https://status.deepseek.com/">官方状态页</a>显示各项服务正常。</p>
+<p><img src="https://techman.blog/assets/media/c2a5f922-60c2-47d6-8ab5-9ddae50cd10f.png" alt="12 月 29 日 DeepSeek 七次状态更新，第二次异常中 Pro 于 16:43 先恢复，Flash 与对话服务于 17:09 恢复"></p>
+<p><em>图据 DeepSeek 官方<a href="https://status.deepseek.com/incidents/7449614145160">第一段</a>、<a href="https://status.deepseek.com/incidents/7449690973320">第二段</a>和<a href="https://status.deepseek.com/incidents/7450284270117">第三段</a>事件记录整理绘制，2026 年 12 月 30 日 08:09 核查。时间均已从 UTC 换算为北京时间，横线表示该次更新没有提到这项服务。</em></p>
+<p><a href="https://status.deepseek.com/incidents/7449614145160">第一份通报</a>和晚间那份很像。15:25，两个模型的 API 和对话服务一起被列为性能下降，15:59 三项一起恢复。19:54，三项再次同时出现在受影响名单里，晚间的恢复通报也一次列全了三项。</p>
+<p>第一次恢复和第二次通报之间隔了 42 分钟。这也解释了一个容易发生的误会。如果一个人 15:30 遇到异常，16:00 看到恢复通知，16:45 又发现网页对话不顺，前后两次经历都能在通报里找到对应时段。把它们当成一次持续了一个多小时的异常，就会漏掉中间的恢复记录。</p>
+<p>第二次异常还有个区别。16:41，最初的通报只列出两个 API。两分钟后，DeepSeek 表示已定位原因、正在修复。这条更新将 Pro 标回正常，同时把对话服务列为性能下降。到 17:09，最后一条更新列出的恢复项目只有 Flash 和对话服务。单看事件页顶部的受影响名单，容易以为三项服务在这 28 分钟里一直处于同一种状态。</p>
+<p>对当时正在网页里聊天的人来说，16:43 这条更新尤其容易看错。即使开发者已经能用 Pro 接口拿到回答，也不能据此推断网页对话已经恢复。状态页给这两项服务分别记了时间。</p>
+<p>晚间事件页列出的起止时刻是 19:54 和 20:35，时长一栏写着 40 分钟。页面只把时刻显示到分，也没有列出有多少请求失败、多少请求只是比平时慢。拿三个时段的长度相加，算不出某个用户当天有多久用不了 DeepSeek。</p>
+<h2 id="1650--pro-">16:50 能换 Pro 写会议纪要，能顺便读张截图吗？</h2>
+<p>假设一个办公助手正拿 Flash 处理两件事。一件是从会议文字稿里找出每个人答应的交付日期，另一件是读一张报错截图，把出错的行号和提示抄出来。到 16:50，按当时已经公布的状态，Pro 恢复正常已有几分钟，Flash 的恢复通知还没来。</p>
+<p>会议文字稿可以原样交给 Pro，应用有机会提前整理出一份待办清单。截图这边却有个更直接的限制。DeepSeek 的<a href="https://api-docs.deepseek.com/zh-cn/quick_start/pricing/">模型能力表</a>列明，Flash 支持图像理解，Pro 不支持。如果应用只拿到了截图，直接换掉请求里的模型名，Pro 依然读不到图里的报错。要是同时保存了报错原文，情况就不同了，应用还能把文字单独发给 Pro 分析。</p>
+<p>如果应用的菜单里还保留着旧版 Flash 和视觉实验版，能不能换回旧版读图？按目前的<a href="https://api-docs.deepseek.com/zh-cn/guides/vision/">图像理解文档</a>和模型表，旧名字 <code>deepseek-v4-flash</code> 和 <code>deepseek-v4-flash-vision-exp</code> 仍可调用，背后的旧模型已经下线。现在用这两个名字发去的请求，都交给 <a href="/posts/deepseek-v4-1-flash-1214-computer-use-ascend-950dt/">V4.1 Flash 1214</a> 处理。菜单里多出两行，实际可选的模型并没有增加。</p>
+<h2 id="heading-1">等不到回答，怎么判断和这三次异常有没有关系？</h2>
+<p>还有一种容易混淆的情况。程序已经连上 DeepSeek，也一直在收到数据包，屏幕上却迟迟没有第一个字。按官方<a href="https://api-docs.deepseek.com/zh-cn/quick_start/rate_limit/">限速与隔离说明</a>，等待期间，流式请求可能收到维持连接的注释，普通请求可能收到空行。它们能说明连接还在，无法证明模型已经开始作答。文档还写明，等了十分钟仍未开始推理，服务器会关闭连接。这里的十分钟指开始推理前的等待，不能拿来当作整篇回答的生成时限。</p>
+<p>等待还会占用并发额度。假设一个普通账号同时发出了 500 个 Pro 请求，在第一份回答结束之前，这些请求就占满了文档列出的 Pro 默认额度。同一账号下，另一个程序即使拿着另一把 API 密钥，也要共用这 500 个名额。Flash 的默认额度是 2500 个，切到 Flash 可能避开 Pro 的并发限制，但 16:41 那样两款模型同时出现性能下降的时刻，额度有余也不保证回答能及时送到。</p>
+<p>所以，复盘那天下午的等待，最有用的线索往往在应用自己留下的记录里。假如同在 16:50，Pro 请求返回了 429，Flash 请求等了很久才显示第一个字，这两条线索就值得分开看。<a href="https://api-docs.deepseek.com/zh-cn/quick_start/error_codes/">官方错误码说明</a>把 429 归为请求速率或并发达到上限。前一笔有明确的限流信号，后一笔与 Flash 尚未通报恢复的时段吻合。如果程序把两种情况都显示为“系统繁忙”，用户就很难分清自己遇到了哪一种。官方另有专门表示服务器繁忙的错误码 503，三份通报均未列出当天各类错误码的占比。</p>
+<p>DeepSeek 没在这三份通报里解释异常的具体起因。回到那两件同时交给办公助手的工作，光知道“DeepSeek 恢复了”还不够。对那份会议文字稿来说，16:43 是个值得再试的时间点。对只有一张截图的任务来说，直到 17:09，才等到能直接看图的那款模型恢复。</p>
+</div>
+<div class="article-likes" data-pagefind-ignore>
+<button id="page-like" class="like-button" type="button" aria-pressed="false" aria-describedby="page-like-message" disabled>
+<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></svg>
+<span id="page-like-label">点赞</span><span id="page-like-count">—</span>
+</button><p id="page-like-message" role="status"></p>
+</div>
+<div class="article-tags" data-pagefind-ignore><a href="https://techman.blog/tags/ai-news/"># AI资讯</a><a href="https://techman.blog/tags/deepseek/"># DeepSeek</a></div>
+<nav class="pagination" aria-label="相邻文章" data-pagefind-ignore><a href="https://techman.blog/posts/google-gemini-4-code-theft-weights-user-data/">← 上一篇</a><a href="https://techman.blog/posts/codex-cloud-iphone-ipad-app-preview-private-link-testflight/">下一篇 →</a></nav>
+<section class="comments-section" data-pagefind-ignore><h2>评论</h2><div id="comments"></div></section>
+</article>
+
+<div class="article-rail">
+<aside class="toc"><div>本篇目录</div><nav aria-label="文章目录"><a class="level-2" href="#heading">下午两次恢复后，晚间又有一条新记录</a><a class="level-2" href="#1650--pro-">16:50 能换 Pro 写会议纪要，能顺便读张截图吗？</a><a class="level-2" href="#heading-1">等不到回答，怎么判断和这三次异常有没有关系？</a></nav></aside>
+</div>
+
+</main>
+</div>
+<button id="back-to-top" class="back-to-top" type="button" aria-label="返回顶部" title="返回顶部" hidden>
+<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14M12 20V8m-5 5 5-5 5 5"/></svg>
+</button>
+</div>
+
+<footer class="site-footer">
+<nav class="friend-links" aria-label="友情链接"><span class="friend-links-label">友情链接</span><a href="https://goflybit.com/#/register?code=a1WT8VR3" target="_blank" rel="noopener noreferrer">Flybit机场</a><a href="https://99ba.net/#/register?code=5Au1et3w" target="_blank" rel="noopener noreferrer">99吧机场</a></nav>
+<span>© Techman 2026</span>
+</footer>
+
+
+
+<dialog id="search-dialog" class="reader-dialog site-search" aria-labelledby="search-title" data-reader-dialog data-pagefind-ignore>
+<header class="reader-dialog-header"><h2 id="search-title">搜索文章</h2><button class="dialog-close" type="button" data-close-dialog aria-label="关闭搜索" title="关闭搜索">×</button></header>
+<div class="reader-dialog-body">
+
+<div id="site-search-ui" data-module="https://techman.blog/pagefind/pagefind-component-ui.js" data-stylesheet="https://techman.blog/pagefind/pagefind-component-ui.css" hidden>
+
+<pagefind-config bundle-path="https://techman.blog/pagefind/" base-url="https://techman.blog/" lang="zh-cn" no-worker></pagefind-config>
+<pagefind-input placeholder="搜索文章标题或正文"></pagefind-input>
+<pagefind-summary></pagefind-summary>
+<pagefind-results></pagefind-results>
+</div>
+<p id="search-status" class="search-status" role="status">正在加载搜索…</p>
+<button id="search-retry" class="button" type="button" hidden>重新加载</button>
+
+</div>
+</dialog>
+
+<script id="blog-comments-config" type="application/json">{"comments":true,"likes":true,"locale":"zh-CN","pageKey":"/p/228f8b6b-2f6e-48a8-9d50-ff30464058e1/","pageTitle":"DeepSeek 一天三次性能下降，Pro 和 Flash 能互相救急吗？","server":"https://upfqpobmiewm.sealosgzg.site","site":"xblog-779c4c70-8e76-4b56-8ee3-5b99bbc44ef2","views":true,"viewsBase":0}</script>
+
+</body>
+</html>
