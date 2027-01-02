@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="default">
+
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude 误把聊天标题发给反欺诈服务商 Sift，企业版和命令行也在内吗？ · 科技狂人</title>
+<meta name="description" content="Claude 聊天标题误发给 Sift，Team 和 Enterprise 也在内。对照网页、桌面、Claude Code 和 Duet 的受影响月份，区分 API 与控制台，核实手机位置授权条件及历史数据删除进度。">
+<meta name="keywords" content="Claude 聊天标题,Sift,Anthropic,Claude Enterprise,Claude Code CLI,Claude Desktop,位置数据">
+<meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://techman.blog/posts/claude-sift-chat-titles-enterprise-cli-privacy-2027/">
+<meta property="og:title" content="Claude 误把聊天标题发给反欺诈服务商 Sift，企业版和命令行也在内吗？">
+<meta property="og:description" content="Claude 聊天标题误发给 Sift，Team 和 Enterprise 也在内。对照网页、桌面、Claude Code 和 Duet 的受影响月份，区分 API 与控制台，核实手机位置授权条件及历史数据删除进度。">
+<meta property="og:url" content="https://techman.blog/posts/claude-sift-chat-titles-enterprise-cli-privacy-2027/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="科技狂人">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://techman.blog/assets/media/a52482fe-a306-4665-a153-332b4be163cd.png"><meta property="og:image:alt" content="科技狂人">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Claude 误把聊天标题发给反欺诈服务商 Sift，企业版和命令行也在内吗？">
+<meta name="twitter:description" content="Claude 聊天标题误发给 Sift，Team 和 Enterprise 也在内。对照网页、桌面、Claude Code 和 Duet 的受影响月份，区分 API 与控制台，核实手机位置授权条件及历史数据删除进度。">
+<meta name="twitter:image" content="https://techman.blog/assets/media/a52482fe-a306-4665-a153-332b4be163cd.png">
+<meta name="author" content="狂人哥"><meta property="article:published_time" content="2027-01-02T20:45:59&#43;08:00"><meta property="article:modified_time" content="2027-01-02T20:46:01&#43;08:00"><meta property="article:tag" content="Claude"><meta property="article:tag" content="AI安全"><meta property="article:tag" content="Anthropic">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://techman.blog/posts/claude-sift-chat-titles-enterprise-cli-privacy-2027/#article","@type":"BlogPosting","author":{"@type":"Person","name":"狂人哥"},"dateModified":"2027-01-02T20:46:01+08:00","datePublished":"2027-01-02T20:45:59+08:00","description":"Claude 聊天标题误发给 Sift，Team 和 Enterprise 也在内。对照网页、桌面、Claude Code 和 Duet 的受影响月份，区分 API 与控制台，核实手机位置授权条件及历史数据删除进度。","headline":"Claude 误把聊天标题发给反欺诈服务商 Sift，企业版和命令行也在内吗？","inLanguage":"zh-CN","mainEntityOfPage":{"@id":"https://techman.blog/posts/claude-sift-chat-titles-enterprise-cli-privacy-2027/","@type":"WebPage"},"url":"https://techman.blog/posts/claude-sift-chat-titles-enterprise-cli-privacy-2027/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://techman.blog/","name":"科技狂人","position":1},{"@type":"ListItem","item":"https://techman.blog/posts/claude-sift-chat-titles-enterprise-cli-privacy-2027/","name":"Claude 误把聊天标题发给反欺诈服务商 Sift，企业版和命令行也在内吗？","position":2}]}]}</script>
+
+<script>(()=>{let mode='system';try{const saved=localStorage.getItem('reader-theme');if(['system','light','dark'].includes(saved))mode=saved}catch{}const root=document.documentElement;root.dataset.colorMode=mode;root.classList.toggle('dark',mode==='dark'||(mode==='system'&&matchMedia('(prefers-color-scheme: dark)').matches))})();</script>
+<link rel="stylesheet" href="https://techman.blog/assets/theme/style.css">
+<link rel="stylesheet" href="https://techman.blog/assets/theme/advertisements.css">
+<link rel="stylesheet" href="https://techman.blog/assets/theme/search.css"><script defer src="https://techman.blog/assets/theme/search.js"></script>
+
+<link rel="stylesheet" href="https://techman.blog/assets/theme/viewer.css">
+<link rel="stylesheet" href="https://techman.blog/assets/theme/reader.css">
+<link rel="icon" href="https://techman.blog/assets/media/a52482fe-a306-4665-a153-332b4be163cd.png">
+<link rel="stylesheet" href="https://techman.blog/assets/theme/artalk.css"><script defer src="https://techman.blog/assets/theme/artalk.js"></script>
+<script defer src="https://techman.blog/assets/theme/theme.js"></script>
+<script defer src="https://techman.blog/assets/theme/reader.js"></script>
+<script defer src="https://techman.blog/assets/theme/viewer.js"></script>
+<script defer src="https://techman.blog/assets/theme/image-viewer.js"></script>
+
+<script defer src="https://techman.blog/assets/theme/interactions.js"></script>
+
+<meta name="msvalidate.01" content="2E98BBEC61E7FACB09A1D966B3AA1A84" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HWDB9J6RQS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-HWDB9J6RQS');
+</script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "ugvntaboy2");
+</script>
+
+<script defer src="https://techman.blog/assets/xblog/google-analytics.js" data-xblog-google-analytics="G-HWDB9J6RQS" data-site-hosts="techman.blog,www.techman.blog"></script></head>
+
+<body class="reader-page article-page">
+
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site-header">
+<div class="header-inner">
+<a class="brand" href="https://techman.blog/"><img src="https://techman.blog/assets/media/a52482fe-a306-4665-a153-332b4be163cd.png" alt="" width="38" height="38"><span>科技狂人</span></a>
+<nav id="site-navigation" aria-label="站点导航"><a href="https://techman.blog/">首页</a><a href="https://techman.blog/categories/aps/">机场推荐</a><a href="https://techman.blog/categories/news/">最新动态</a><a href="https://techman.blog/categories/docs/">使用教程</a><a href="https://techman.blog/categories/si/">SI&amp;AI资讯</a><a href="https://techman.blog/categories/qs/">常见问题</a></nav>
+<a class="search-toggle" href="https://techman.blog/search/" data-open-dialog="search-dialog" aria-haspopup="dialog" aria-controls="search-dialog" aria-label="搜索" title="搜索"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a>
+<button id="theme-mode" class="theme-toggle theme-cycle" type="button" aria-label="明暗模式：跟随系统，点击切换为明亮" title="跟随系统 · 点击切换为明亮">
+<svg class="theme-icon-system" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>
+<svg class="theme-icon-moon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 15.5A8.5 8.5 0 0 1 8.5 3.8 8.5 8.5 0 1 0 20.2 15.5Z"/></svg>
+<svg class="theme-icon-sun" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+<span id="theme-mode-status" class="visually-hidden" role="status" aria-live="polite"></span>
+<button id="menu-toggle" class="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" aria-label="打开菜单" title="打开菜单">
+<svg class="menu-icon-open" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+<svg class="menu-icon-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
+</button>
+</div>
+</header>
+
+<div class="page-viewport article-viewport"><div class="page-scroll article-scroll">
+<main id="main" tabindex="-1" class="shell article-shell" data-has-toc="true">
+
+<nav class="breadcrumbs" aria-label="面包屑导航"><ol><li><a href="https://techman.blog/">科技狂人</a></li><li><span aria-current="page">Claude 误把聊天标题发给反欺诈服务商 Sift，企业版和命令行也在内吗？</span></li></ol></nav>
+
+
+
+<article data-pagefind-body>
+<header class="article-header">
+<div class="eyebrow" data-pagefind-ignore>文章</div>
+<h1 data-pagefind-meta="title">Claude 误把聊天标题发给反欺诈服务商 Sift，企业版和命令行也在内吗？</h1>
+<div class="metadata" data-pagefind-ignore><span>狂人哥</span><time datetime="2027-01-02T20:45:59&#43;08:00">2027-01-02</time><span><span id="page-views">—</span> 次阅读</span></div>
+<div class="chips" data-pagefind-ignore><a href="https://techman.blog/categories/si/">SI&amp;AI资讯</a></div>
+</header>
+<div class="prose"><p>假如你在公司电脑上用 Claude Desktop 草拟过一份续约方案，又在终端里用 Claude Code 写过代码，哪条记录的标题可能到了反欺诈服务商 Sift 手里？按 Anthropic 最新披露的范围，前一条有可能，即便登录的是企业账号。终端里那条则在明确排除之列。</p>
+<p>北京时间 1 月 1 日，<a href="https://www.ithome.com/1/050/742.htm">IT之家报道</a>了这次误发事件。根据 <a href="https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider">Anthropic 在帮助中心的说明</a>，公司把聊天、项目和作品（Artifacts）的标题误发给了负责识别虚假账号与欺诈行为的 Sift。Claude 网页和标准桌面版的聊天标题受影响时间从 2024 年 6 月延续到 2026 年 12 月，<strong>覆盖所有套餐，包括 Team 和 Enterprise</strong>。公司说，Sift 不需要收到这么多信息。</p>
+<h2 id="heading">一个标题能告诉别人多少事？</h2>
+<p>研究者 David Bellamy <a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence">公开的一份桌面版记录</a>里，一条 2026 年 9 月的聊天标题已经能让人看出他在查哪类健康问题。记录里看不到提问的细节，也看不到 Claude 的回答。标题旁边还有账号标识和那次聊天的网址。</p>
+<p>在<a href="https://news.ycombinator.com/item?id=51134890">围绕这份记录的讨论</a>中，有读者担心，平时用 Claude 查病历、聊私人困扰，即便服务商只看到标题，也足以知道一些自己不愿对外透露的事。还有开发者追问，电脑上的 Claude Code 会不会也涉及类似情况。</p>
+<p>这里有个细节值得留意。账号标识本身未必能告诉接收方用户姓甚名谁，但只要多条记录带着同一标识，就有可能把它们归到同一个账号下。Bellamy 公开的样本能说明标题和标识同时出现，无法证明 Sift 做过这样的汇总。</p>
+<p>Anthropic 确认没有共享完整对话。不过，侧栏里那些大多由 Claude 自动概括的短标题，有时也会逐字引用提示词，用户还能自行改名。比方说，法务把两条聊天分别改成“甲公司续约”和“甲公司解约赔偿”，以后查找合同方便了，看到标题的人也就能猜到双方正在考虑哪些选择。</p>
+<p>项目和作品的命名也有类似的问题。一份尚未公开的产品方案，假如标题里写着产品代号和预计上市月份，单看标题就能知道部分计划。Anthropic 在说明里列出了这类标题，没有说 Sift 收到了方案正文或整套项目文件。</p>
+<h2 id="heading-1">企业账号这次也在范围内吗？</h2>
+<p>刚看过 <a href="/posts/claude-desktop-umber-finch-device-check-privacy-2026/">Umber Finch 设备检查事件</a> 的用户，可能记得企业账号被排除过。<a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">当时的说明</a>针对的是 2026 年 12 月 15 日至 27 日的一项桌面测试。在使用桌面版的 Free、Pro、Max 和 Ultra 账号中，测试覆盖了不到一成。Team 和 Enterprise 都没参加。</p>
+<p>两件事都与防范欺诈有关，但前一次检查的是设备信息，Anthropic 称测试没有读取聊天和文档。这一次，发送给外部服务商的信息里出现了页面标题，时间最早可以追溯到设备测试开始前两年多。一家公司即使从没参加过那次测试，员工在标准版里留下的标题仍可能受影响。</p>
+<p>“所有套餐”说明企业客户也在范围内。至于一家公司的多少人、哪些对话确实传出了标题，公告没有给出清单，也没有公布全部受影响账号的数量。</p>
+<p>另有一类企业部署可排除在外。Anthropic 在说明中单独列出了 Claude Desktop 的<a href="https://claude.com/docs/third-party/claude-desktop/overview">第三方模式</a>，也就是由组织另外配置模型推理服务商的一种部署方式。员工在公司电脑上安装普通客户端，用公司分配的账号登录，并不会因此自动进入这种模式。</p>
+<p><img src="https://techman.blog/assets/media/e701606f-3f12-4c61-8133-04e2d2a86a98.png" alt="Claude 网页和桌面版、Claude Code 网页及桌面版、Claude Duet 的聊天标题受影响月份对照"></p>
+<p><em>科技狂人根据 <a href="https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider">Anthropic 帮助中心</a>所列月份绘制，核查于北京时间 2027 年 1 月 2 日 20:41。图中只列聊天标题，手机位置另有条件。</em></p>
+<h2 id="-claude-code">同样是 Claude Code，哪些入口受影响？</h2>
+<p>以 2026 年 8 月为例，在浏览器里使用 Claude Code，已经过了官方列出的 1 至 5 月受影响期。换到 Claude Desktop 里的 Code 页面，仍在受影响期内，因为这一项覆盖 2026 年全年。直接在终端运行的命令行版（CLI）则被明确排除。</p>
+<p>普通 Claude 网页聊天的时间更长。开发者即使平时只在终端写代码，偶尔打开普通网页版让 Claude 帮忙解释报错，那次网页聊天仍要单独看。Claude Duet 的网页和桌面版受影响的月份则是 2026 年 9 月至 12 月。</p>
+<p>使用 API 的团队还会碰到另一个区别。Anthropic 称，Claude API 没有把标题发给 Sift，API 请求和响应也没有共享。Amazon Bedrock、Google Vertex AI、Microsoft Foundry 和 Claude for Government 同样列在标题排除名单中。</p>
+<p>但如果开发者还登录过 Claude Console 查看用量，就要考虑另一类信息。控制台的页面地址可能包含搜索词、用量筛选条件，或共享的 Playground 链接里一段提示词的开头。这个区别也解释了为什么 API 请求没有共享，使用控制台的人仍有可能传出文字。</p>
+<p>预填提示词的链接最能说明这个问题。<a href="https://support.claude.com/en/articles/14729294-open-claude-desktop-with-a-link">Claude 的桌面链接文档</a>介绍了一种方便同事复用提示词的功能。收到链接的人点开后，输入框里已经填好要问的问题，还可以改几个字再发送。之所以能提前显示，是因为链接本身就带着这段话。发给服务商的页面地址如果包含这样的文字，接收方无需拿到模型的回答，也可能读到问题。</p>
+<h2 id="heading-2">手机位置要看哪段时间？</h2>
+<p>手机这一项有两个条件。用户曾允许 Claude 应用访问位置，使用的又是 2025 年 9 月至 2026 年 7 月间发布的版本，Sift 才可能通过该应用取得设备位置。这里的日期指版本发布时间。比如手机在 2026 年 8 月仍装着当年 6 月发布的旧版，仅凭使用日期就无法排除影响。公告没有给出定位精度、采集频率，也没有说每位授权用户都被定位过。</p>
+<p>Anthropic 建议 iOS 和安卓用户将应用更新到 1.260709 或更高版本，网页用户刷新已打开的标签页，桌面用户重启应用。<a href="https://www.axios.com/2027/01/01/anthropics-data-tracking-scandal-claude">Axios 在 1 月 1 日报道</a>，记者看到更新后的代码用统一的“Claude”替换了实际聊天标题。</p>
+<p>至于已经传出的标题，Sift 向 Anthropic 保证不会拿它们训练模型。<a href="https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training">Anthropic 的商业产品政策</a>则写明，默认不使用客户的输入输出训练模型，用户主动提交反馈等情况另有规定。前一项是供应商对标题用途的保证，后一项约束 Anthropic 自己如何使用客户内容。</p>
+<p>即使客户端已经更新，Sift 收到的旧记录何时能从它的系统里清除？截至 1 月 2 日，Anthropic 仍称正与 Sift 合作删除相关数据，同时审查向其他供应商共享了哪些信息。公司尚未公布删除完成时间。</p>
+</div>
+<div class="article-likes" data-pagefind-ignore>
+<button id="page-like" class="like-button" type="button" aria-pressed="false" aria-describedby="page-like-message" disabled>
+<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></svg>
+<span id="page-like-label">点赞</span><span id="page-like-count">—</span>
+</button><p id="page-like-message" role="status"></p>
+</div>
+<div class="article-tags" data-pagefind-ignore><a href="https://techman.blog/tags/claude/"># Claude</a><a href="https://techman.blog/tags/ai-security/"># AI安全</a><a href="https://techman.blog/tags/anthropic/"># Anthropic</a></div>
+<nav class="pagination" aria-label="相邻文章" data-pagefind-ignore><a href="https://techman.blog/posts/grok-5-beta-ultra-access-build-api-pricing/">← 上一篇</a><a href="https://techman.blog/posts/gemini-flash-api-pricing-january-2027-legacy-models/">下一篇 →</a></nav>
+<section class="comments-section" data-pagefind-ignore><h2>评论</h2><div id="comments"></div></section>
+</article>
+
+<div class="article-rail">
+<aside class="toc"><div>本篇目录</div><nav aria-label="文章目录"><a class="level-2" href="#heading">一个标题能告诉别人多少事？</a><a class="level-2" href="#heading-1">企业账号这次也在范围内吗？</a><a class="level-2" href="#-claude-code">同样是 Claude Code，哪些入口受影响？</a><a class="level-2" href="#heading-2">手机位置要看哪段时间？</a></nav></aside>
+</div>
+
+</main>
+</div>
+<button id="back-to-top" class="back-to-top" type="button" aria-label="返回顶部" title="返回顶部" hidden>
+<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14M12 20V8m-5 5 5-5 5 5"/></svg>
+</button>
+</div>
+
+<footer class="site-footer">
+<nav class="friend-links" aria-label="友情链接"><span class="friend-links-label">友情链接</span><a href="https://goflybit.com/#/register?code=a1WT8VR3" target="_blank" rel="noopener noreferrer">Flybit机场</a><a href="https://99ba.net/#/register?code=5Au1et3w" target="_blank" rel="noopener noreferrer">99吧机场</a></nav>
+<span>© Techman 2026</span>
+</footer>
+
+
+
+<dialog id="search-dialog" class="reader-dialog site-search" aria-labelledby="search-title" data-reader-dialog data-pagefind-ignore>
+<header class="reader-dialog-header"><h2 id="search-title">搜索文章</h2><button class="dialog-close" type="button" data-close-dialog aria-label="关闭搜索" title="关闭搜索">×</button></header>
+<div class="reader-dialog-body">
+
+<div id="site-search-ui" data-module="https://techman.blog/pagefind/pagefind-component-ui.js" data-stylesheet="https://techman.blog/pagefind/pagefind-component-ui.css" hidden>
+
+<pagefind-config bundle-path="https://techman.blog/pagefind/" base-url="https://techman.blog/" lang="zh-cn" no-worker></pagefind-config>
+<pagefind-input placeholder="搜索文章标题或正文"></pagefind-input>
+<pagefind-summary></pagefind-summary>
+<pagefind-results></pagefind-results>
+</div>
+<p id="search-status" class="search-status" role="status">正在加载搜索…</p>
+<button id="search-retry" class="button" type="button" hidden>重新加载</button>
+
+</div>
+</dialog>
+
+<script id="blog-comments-config" type="application/json">{"comments":true,"likes":true,"locale":"zh-CN","pageKey":"/p/9763218a-11f3-483c-8e9e-b03d88b9b95c/","pageTitle":"Claude 误把聊天标题发给反欺诈服务商 Sift，企业版和命令行也在内吗？","server":"https://upfqpobmiewm.sealosgzg.site","site":"xblog-779c4c70-8e76-4b56-8ee3-5b99bbc44ef2","views":true,"viewsBase":0}</script>
+
+</body>
+</html>
